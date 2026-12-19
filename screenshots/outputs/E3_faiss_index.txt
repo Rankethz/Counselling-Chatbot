@@ -1,0 +1,11 @@
+# Evidence: E3_faiss_index
+# Captured: 2026-12-19T07:52:17 | Google Colab
+
+Embedding model loaded on cuda in 7.1 s (cached in Drive: models/huggingface_cache)
+Built new index: 26 embeddings in 1.0 s
+
+FAISS index type : IndexFlatIP
+Vectors in index : 26
+Dimension        : 384
+Vector norm check: 1.0000 (should be 1.0000)
+Files            : faiss_index.bin, chunk_embeddings.npy, index_manifest.json

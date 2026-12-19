@@ -1,0 +1,13 @@
+# Evidence: S2_ollama_verification
+# Captured: 2026-12-19T07:52:09 | Google Colab
+
+                                Check Status                                 Detail
+0                    Ollama installed   PASS                                0.40.24
+1            Ollama server responding   PASS                 http://127.0.0.1:11434
+2       Model 'llama3.2:3b' available   PASS                                   3.2B
+3        Real inference returned text   PASS                              66 tokens
+4  Model running on GPU (recommended)   PASS                               100% GPU
+5       Inference test saved to Drive   PASS  evaluation/ollama_inference_test.json
+==============================================================
+ STAGE 2 COMPLETE - Ollama model is running and responding
+==============================================================

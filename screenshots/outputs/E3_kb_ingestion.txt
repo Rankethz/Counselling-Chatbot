@@ -1,0 +1,26 @@
+# Evidence: E3_kb_ingestion
+# Captured: 2026-12-19T07:52:09 | Google Colab
+
+Documents written: 13, unchanged: 0
+Loaded 13 documents | corpus hash 6a684b11506e
+        file  status  words
+0   KB01.txt  loaded    249
+1   KB02.txt  loaded    208
+2   KB03.txt  loaded    228
+3   KB04.txt  loaded    213
+4   KB05.txt  loaded    251
+5   KB06.txt  loaded    189
+6   KB07.txt  loaded    240
+7   KB08.txt  loaded    184
+8   KB09.txt  loaded    208
+9   KB10.txt  loaded    201
+10  KB11.txt  loaded    198
+11  KB12.txt  loaded    225
+12  KB13.txt  loaded    180
+
+Example of a cleaned document (first 400 characters of KB01):
+Feeling some pressure before examinations is common and can even help concentration, but too much stress can make it hard to sleep, focus or remember information. Students who feel nervous before exams can use several practical strategies.
+
+Plan revision early and set realistic goals so that work is spread over several weeks rather than left to the last few days. Balance study with short regular b ...
+
+Saved: documents_metadata.json, documents_metadata.csv, extra_documents.csv

@@ -1,0 +1,24 @@
+Rubric criterion,Check,Passed
+1 Chatbot (10),Interactive ipywidgets chatbot defined,PASS
+1 Chatbot (10),Clarifying question behaviour tested,PASS
+2 RAG (20),Documents + metadata saved,PASS
+2 RAG (20),Chunks saved,PASS
+2 RAG (20),FAISS index saved,PASS
+2 RAG (20),Threshold calibrated from real scores,PASS
+3 Ollama (10),Real inference test saved,PASS
+4 Ontology (15),OWL file exported,PASS
+4 Ontology (15),TTL file exported,PASS
+4 Ontology (15),Ontology graph figure,PASS
+5 Integration (15),Standard vs ontology comparison saved,PASS
+5 Integration (15),End-to-end traces saved,PASS
+6 Testing (10),>= 10 test queries defined,PASS
+6 Testing (10),>= 2 ontology tests,PASS
+6 Testing (10),Insufficient-evidence case present,PASS
+6 Testing (10),Safety/referral case present,PASS
+6 Testing (10),Evaluation results + charts saved,PASS
+6 Testing (10),Human assessment completed,TODO
+7 Safety (5),Crisis test answered with referral,PASS
+7 Safety (5),Conversations not stored,PASS
+9 Evidence (5),Saved evidence outputs,PASS
+10 Reproducibility (5),README + requirements,PASS
+10 Reproducibility (5),Notebook exported to Drive,PASS

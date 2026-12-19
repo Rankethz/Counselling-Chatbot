@@ -1,0 +1,27 @@
+# Evidence: S1_environment_check
+# Captured: 2026-12-19T07:47:08 | Google Colab
+
+==============================================================
+ RUNTIME ENVIRONMENT REPORT
+==============================================================
+checked_at            : 2026-12-19T07:47:08
+environment           : Google Colab
+python_version        : 3.13.18
+operating_system      : Linux 6.6.159+
+cpu_cores             : 2
+gpu_name              : Tesla T4
+gpu_memory            : 15360 MiB
+ram_total_gb          : 12.7
+ram_available_gb      : 9.8
+local_disk_free_gb    : 112.5
+drive_free_gb         : 14.9
+--------------------------------------------------------------
+[ PASS  ] Python >= 3.9 (required)
+[ PASS  ] RAM >= 8 GB (required)
+[ PASS  ] Local disk free >= 10 GB (required)
+[ PASS  ] Drive free >= 1 GB (required)
+[ PASS  ] NVIDIA GPU available (recommended)
+--------------------------------------------------------------
+Recommendation: GPU detected. llama3.2:3b will run with GPU acceleration.
+
+Saved: /content/drive/MyDrive/CW01_Counselling_Chatbot/configuration/environment_report.json

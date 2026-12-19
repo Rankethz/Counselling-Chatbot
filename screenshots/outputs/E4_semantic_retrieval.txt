@@ -1,0 +1,16 @@
+# Evidence: E4_semantic_retrieval
+# Captured: 2026-12-19T07:52:18 | Google Colab
+
+Query : How can I stop feeling so anxious before my final exams?
+Top-5 chunks retrieved in 156 ms (cosine similarity, higher = more similar):
+
+  #1 score=0.7227 | KB01-C02 | Coping with Examination Stress
+      "reduce stress and improve sleep. Talking to friends, classmates in a study group or someone you trust can make pressure feel more manageable. If anxiety rises d..."
+  #2 score=0.7157 | KB01-C01 | Coping with Examination Stress
+      "Feeling some pressure before examinations is common and can even help concentration, but too much stress can make it hard to sleep, focus or remember informatio..."
+  #3 score=0.5797 | KB02-C02 | Effective Revision and Exam Preparation Techniques
+      "question format. If something is unclear, ask a lecturer, tutor or classmate early instead of waiting until the night before. Revise during the times of day whe..."
+  #4 score=0.5171 | KB02-C01 | Effective Revision and Exam Preparation Techniques
+      "Good exam preparation starts with a realistic revision schedule. List every exam, its date and the topics it covers, then break the material into manageable chu..."
+  #5 score=0.5046 | KB08-C02 | General Student Wellbeing and Healthy Routines
+      "early signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and br..."

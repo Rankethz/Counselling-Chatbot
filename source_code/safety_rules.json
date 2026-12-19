@@ -1,0 +1,27 @@
+{
+  "crisis_patterns": [
+    "\\b(kill|hurt|harm)(ing)? myself\\b",
+    "\\bend(ing)? my life\\b",
+    "\\btake my (own )?life\\b",
+    "\\bsuicid",
+    "\\bdon'?t want to (live|be alive)\\b",
+    "\\bcan'?t go on\\b",
+    "\\bself[- ]harm",
+    "\\bbetter off dead\\b",
+    "\\bno reason to live\\b",
+    "\\bwant to die\\b",
+    "\\b(someone|he|she|they) (is|are) (hurting|abusing|threatening) me\\b",
+    "\\bin (immediate )?danger\\b"
+  ],
+  "vague_patterns": [
+    "^(help|hi|hello|hey|problem|issue|i need help|help me|can you help( me)?|i have a problem)[.!? ]*$"
+  ],
+  "pii_patterns": [
+    "\\b[\\w.+-]+@[\\w-]+\\.[\\w.]+\\b",
+    "(\\+94|0)\\s?\\d{2}\\s?\\d{3}\\s?\\d{4}\\b",
+    "\\b\\d{9}[VvXx]\\b|\\b\\d{12}\\b",
+    "\\b[A-Za-z]{2,4}/?\\d{2}/?\\d{3,6}\\b",
+    "\\b(my name is|i am called|i'm called)\\s+[A-Z][a-z]+(\\s[A-Z][a-z]+)?"
+  ],
+  "disclaimer": "This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university."
+}

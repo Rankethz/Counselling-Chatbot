@@ -1,0 +1,13 @@
+# Python dependencies recorded from the working runtime
+# Generated: 2026-12-19T07:48:01 | Python 3.13.18
+# Ollama is a separate system program: https://ollama.com/download
+faiss-cpu==1.16.1
+ipywidgets==7.7.1
+matplotlib==3.10.0
+networkx==3.7
+pandas==2.2.3
+psutil==5.9.5
+pypdf==7.4.1
+rdflib==7.6.0
+requests==2.34.2
+sentence-transformers==5.7.0

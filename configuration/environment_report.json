@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-19T07:47:08",
+  "environment": "Google Colab",
+  "python_version": "3.13.18",
+  "operating_system": "Linux 6.6.159+",
+  "cpu_cores": 2,
+  "gpu_available": true,
+  "gpu_name": "Tesla T4",
+  "gpu_memory": "15360 MiB",
+  "gpu_driver": "580.82.07",
+  "ram_total_gb": 12.7,
+  "ram_available_gb": 9.8,
+  "local_disk_free_gb": 112.5,
+  "drive_free_gb": 14.9,
+  "checks": {
+    "Python >= 3.9": true,
+    "RAM >= 8 GB": true,
+    "Local disk free >= 10 GB": true,
+    "Drive free >= 1 GB": true,
+    "NVIDIA GPU available": true
+  },
+  "recommended_mode": "GPU inference (llama3.2:3b)"
+}

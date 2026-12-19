@@ -1,0 +1,13 @@
+# Evidence: E2_ollama_models
+# Captured: 2026-12-19T07:49:32 | Google Colab
+
+Models installed in the local Ollama server (http://127.0.0.1:11434):
+         Model  Size (GB) Family Parameters Quantisation Format             Modified
+0  llama3.2:3b       1.88  llama       3.2B       Q4_K_M   gguf  2026-12-19T07:49:31
+
+Selected model     : llama3.2:3b
+Family             : llama
+Parameter size     : 3.2B
+Quantisation       : Q4_K_M
+Max context length : 131072 tokens (this project uses num_ctx=4096)
+Licence (first line): LLAMA 3.2 COMMUNITY LICENSE AGREEMENT

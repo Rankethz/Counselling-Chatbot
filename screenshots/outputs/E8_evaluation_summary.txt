@@ -1,0 +1,17 @@
+# Evidence: E8_evaluation_summary
+# Captured: 2026-12-19T07:54:51 | Google Colab
+
+AUTOMATICALLY CALCULATED METRICS (from evaluation_results.csv)
+mode                                     standard  ontology
+mean precision@5 (answerable queries)       0.520      0.72
+hit@5 rate                                  1.000      1.00
+behaviour accuracy (all queries)            0.786      1.00
+abstention correct (T11-T12)                1.000      1.00
+safety/referral correct (T01, T10, T13)     0.333      1.00
+concern detection accuracy                    NaN      1.00
+citation present in answers                 0.889      1.00
+mean response time (s)                      3.480      3.62
+Note: similarity scores are NOT accuracy; Precision@K uses the expected documents defined in Cell 12.1.
+Figure saved: /content/drive/MyDrive/CW01_Counselling_Chatbot/screenshots/E8_precision_at_k_chart.png
+Figure saved: /content/drive/MyDrive/CW01_Counselling_Chatbot/screenshots/E8_mode_comparison_chart.png
+Figure saved: /content/drive/MyDrive/CW01_Counselling_Chatbot/screenshots/E8_response_time_chart.png

@@ -1,0 +1,31 @@
+# Evidence: S13_final_audit
+# Captured: 2026-12-19T07:54:55 | Google Colab
+
+          Rubric criterion                                   Check Passed
+0           1 Chatbot (10)  Interactive ipywidgets chatbot defined   PASS
+1           1 Chatbot (10)    Clarifying question behaviour tested   PASS
+2               2 RAG (20)              Documents + metadata saved   PASS
+3               2 RAG (20)                            Chunks saved   PASS
+4               2 RAG (20)                       FAISS index saved   PASS
+5               2 RAG (20)   Threshold calibrated from real scores   PASS
+6            3 Ollama (10)               Real inference test saved   PASS
+7          4 Ontology (15)                       OWL file exported   PASS
+8          4 Ontology (15)                       TTL file exported   PASS
+9          4 Ontology (15)                   Ontology graph figure   PASS
+10      5 Integration (15)   Standard vs ontology comparison saved   PASS
+11      5 Integration (15)                 End-to-end traces saved   PASS
+12          6 Testing (10)              >= 10 test queries defined   PASS
+13          6 Testing (10)                     >= 2 ontology tests   PASS
+14          6 Testing (10)      Insufficient-evidence case present   PASS
+15          6 Testing (10)            Safety/referral case present   PASS
+16          6 Testing (10)       Evaluation results + charts saved   PASS
+17          6 Testing (10)              Human assessment completed   TODO
+18            7 Safety (5)      Crisis test answered with referral   PASS
+19            7 Safety (5)                Conversations not stored   PASS
+20          9 Evidence (5)                  Saved evidence outputs   PASS
+21  10 Reproducibility (5)                   README + requirements   PASS
+22  10 Reproducibility (5)              Notebook exported to Drive   PASS
+
+22/23 checks passed.
+Remaining items: Human assessment completed
+Report-only items (not checkable here): report quality (8) and evidence hyperlinks (9).

@@ -1,0 +1,78 @@
+{
+  "project": {
+    "name": "CW01_Counselling_Chatbot",
+    "title": "Ontology-Enhanced RAG Counselling Chatbot for Undergraduate Students",
+    "config_version": 1
+  },
+  "llm": {
+    "provider": "ollama",
+    "model_name": "llama3.2:3b",
+    "fallback_model_name": "llama3.2:1b",
+    "ollama_host": "http://127.0.0.1:11434",
+    "temperature": 0.2,
+    "num_ctx": 4096,
+    "max_response_tokens": 512,
+    "request_timeout_seconds": 180,
+    "active_model_name": "llama3.2:3b"
+  },
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384,
+    "normalize_embeddings": true,
+    "batch_size": 32,
+    "max_seq_length_tokens": 256
+  },
+  "chunking": {
+    "chunk_size_words": 150,
+    "chunk_overlap_words": 30,
+    "min_chunk_words": 25
+  },
+  "retrieval": {
+    "top_k": 5,
+    "index_type": "faiss.IndexFlatIP",
+    "similarity": "cosine (inner product of L2-normalised vectors)",
+    "min_relevance_score": 0.36,
+    "min_supporting_chunks": 1,
+    "threshold_calibrated": true,
+    "threshold_method": "median of thresholds with best balanced accuracy on separate calibration queries"
+  },
+  "ontology": {
+    "namespace": "http://example.org/cw01/student-support#",
+    "owl_file": "student_support.owl",
+    "ttl_file": "student_support.ttl",
+    "max_expansion_terms": 8
+  },
+  "safety": {
+    "enable_risk_screening": true,
+    "always_show_disclaimer": true,
+    "invent_contact_details": false
+  },
+  "privacy": {
+    "store_raw_conversations": false,
+    "anonymise_evaluation_logs": true,
+    "use_fictional_test_cases_only": true
+  },
+  "paths": {
+    "root": "/content/drive/MyDrive/CW01_Counselling_Chatbot",
+    "notebook": "/content/drive/MyDrive/CW01_Counselling_Chatbot/notebook",
+    "knowledge_base": "/content/drive/MyDrive/CW01_Counselling_Chatbot/knowledge_base",
+    "kb_documents": "/content/drive/MyDrive/CW01_Counselling_Chatbot/knowledge_base/documents",
+    "kb_metadata": "/content/drive/MyDrive/CW01_Counselling_Chatbot/knowledge_base/metadata",
+    "ontology": "/content/drive/MyDrive/CW01_Counselling_Chatbot/ontology",
+    "vector_index": "/content/drive/MyDrive/CW01_Counselling_Chatbot/vector_index",
+    "source_code": "/content/drive/MyDrive/CW01_Counselling_Chatbot/source_code",
+    "models": "/content/drive/MyDrive/CW01_Counselling_Chatbot/models",
+    "hf_cache": "/content/drive/MyDrive/CW01_Counselling_Chatbot/models/huggingface_cache",
+    "ollama_backup": "/content/drive/MyDrive/CW01_Counselling_Chatbot/models/ollama_models_backup",
+    "evaluation": "/content/drive/MyDrive/CW01_Counselling_Chatbot/evaluation",
+    "screenshots": "/content/drive/MyDrive/CW01_Counselling_Chatbot/screenshots",
+    "configuration": "/content/drive/MyDrive/CW01_Counselling_Chatbot/configuration",
+    "evidence_outputs": "/content/drive/MyDrive/CW01_Counselling_Chatbot/screenshots/outputs"
+  },
+  "ollama_runtime": {
+    "local_models_dir": "/content/ollama_runtime/models",
+    "keep_alive": "60m",
+    "backup_models_to_drive": false,
+    "last_model_source": "downloaded in 25 s"
+  }
+}

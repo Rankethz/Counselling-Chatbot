@@ -1,0 +1,773 @@
+{
+  "OT1_standard": {
+    "mode": "standard",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:52:40",
+    "original_query": "I keep putting things off and my deadlines are piling up.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "I keep putting things off and my deadlines are piling up.",
+    "concerns": [],
+    "relationships": [],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.5956701040267944,
+        "chunk_id": "KB04-C02",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "category": "time_management",
+        "similarity": 0.5956701040267944,
+        "ontology_linked": false,
+        "text": "are studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add accountability. Notice unhelpful thoughts such as \"I must make this perfect\" or \"I work better under pressure\" and replace"
+      },
+      {
+        "rank": 2,
+        "score": 0.5223737955093384,
+        "chunk_id": "KB04-C01",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "category": "time_management",
+        "similarity": 0.5223737955093384,
+        "ontology_linked": false,
+        "text": "Procrastination means repeatedly delaying work even when we know the delay will cause problems. It is very common among students and is often linked to tasks feeling too large, unclear, boring or stressful, or to fear of not doing well. Break large assignments into small, specific steps, for example"
+      },
+      {
+        "rank": 3,
+        "score": 0.49929988384246826,
+        "chunk_id": "KB06-C02",
+        "doc_id": "KB06",
+        "title": "Creating a Weekly Study Plan",
+        "category": "study_planning",
+        "similarity": 0.49929988384246826,
+        "ontology_linked": false,
+        "text": "and social time. A plan that leaves no free time is unlikely to be followed. Keep some flexible time for unexpected tasks. At the end of each week, review what worked and what did not, then adjust the next week's plan. If you repeatedly cannot complete your plan, the plan may be unrealistic, or ther"
+      },
+      {
+        "rank": 4,
+        "score": 0.48123788833618164,
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "category": "time_management",
+        "similarity": 0.48123788833618164,
+        "ontology_linked": false,
+        "text": "much time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking"
+      },
+      {
+        "rank": 5,
+        "score": 0.40370723605155945,
+        "chunk_id": "KB05-C02",
+        "doc_id": "KB05",
+        "title": "Academic Difficulties: Falling Behind or Failing an Assessment",
+        "category": "academic_difficulties",
+        "similarity": 0.40370723605155945,
+        "ontology_linked": false,
+        "text": "assessments that are coming soon. Third, ask for help early. Lecturers and tutors often offer office hours where students can ask questions about content or feedback. Academic advisors or personal tutors can help you understand options such as resits, extensions or changes to your study load. Many u"
+      }
+    ],
+    "best_similarity": 0.5957,
+    "threshold": 0.36,
+    "referrals": [],
+    "institutional_fact_request": false,
+    "decision": "answer",
+    "answer": "I'm here to help you get back on track. It sounds like you're feeling overwhelmed with your deadlines and procrastination is becoming a challenge. \n\nHere are some practical tips to help you overcome procrastination and build motivation:\n\n1. Break down large tasks into smaller, manageable steps, as suggested in [S2]. This will help you make progress and build momentum. \n2. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them, as recommended in [S1].\n3. Remove distractions by silencing notifications, closing unused browser tabs, and telling others when you are studying, as suggested in [S2].\n4. Create a weekly study plan that leaves some flexible time for unexpected tasks, as advised in [S3]. This will help you avoid burnout and ensure you're making progress.\n\nRemember, progress matters more than perfection, and it's okay to ask for help if you're struggling. If you're consistently feeling overwhelmed or struggling with procrastination, consider talking to an academic advisor, a study skills adviser, or the student counselling service, as suggested in [S1].\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB04-C02",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "similarity": 0.5957
+      },
+      {
+        "label": "S2",
+        "chunk_id": "KB04-C01",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "similarity": 0.5224
+      },
+      {
+        "label": "S3",
+        "chunk_id": "KB06-C02",
+        "doc_id": "KB06",
+        "title": "Creating a Weekly Study Plan",
+        "similarity": 0.4993
+      },
+      {
+        "label": "S4",
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "similarity": 0.4812
+      },
+      {
+        "label": "S5",
+        "chunk_id": "KB05-C02",
+        "doc_id": "KB05",
+        "title": "Academic Difficulties: Falling Behind or Failing an Assessment",
+        "similarity": 0.4037
+      }
+    ],
+    "cited_labels": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "llm_time_s": 3.61,
+    "llm_tokens_per_s": 71.4,
+    "prompt": "ONTOLOGY KNOWLEDGE:\nNone (no ontology concept detected or standard RAG mode).\n\nEVIDENCE:\n[S1] (KB04 - Overcoming Procrastination and Building Motivation)\nare studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add accountability. Notice unhelpful thoughts such as \"I must make this perfect\" or \"I work better under pressure\" and replace them with realistic goals. Progress matters more than perfection. If procrastination is linked to feeling low, anxious or overwhelmed for a long period, or if you are falling seriously behind, talk to an academic advisor, a study skills adviser or the student counselling service.\n\n[S2] (KB04 - Overcoming Procrastination and Building Motivation)\nProcrastination means repeatedly delaying work even when we know the delay will cause problems. It is very common among students and is often linked to tasks feeling too large, unclear, boring or stressful, or to fear of not doing well. Break large assignments into small, specific steps, for example: find three sources, write the introduction outline, draft one section. Starting with an easier part builds momentum. Some students prefer to tackle the most awkward task first thing in the day so that the rest of the day feels easier. Use short, timed work sessions such as 25 minutes of focused work followed by a 5-minute break. Remove distractions by silencing notifications, closing unused browser tabs and telling others when you are studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add\n\n[S3] (KB06 - Creating a Weekly Study Plan)\nand social time. A plan that leaves no free time is unlikely to be followed. Keep some flexible time for unexpected tasks. At the end of each week, review what worked and what did not, then adjust the next week's plan. If you repeatedly cannot complete your plan, the plan may be unrealistic, or there may be underlying difficulties worth discussing with an academic advisor or study skills adviser.\n\n[S4] (KB03 - Time Management for University Students)\nmuch time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking tasks for the times when you are most alert. Set a daily start and finish time for study, build in free time each day, and keep at least one day per week mostly free. Use calendar reminders for deadlines and appointments. If you consistently cannot fit everything in, talk to your academic advisor or personal tutor about workload, deadlines or study options.\n\n[S5] (KB05 - Academic Difficulties: Falling Behind or Failing an Assessment)\nassessments that are coming soon. Third, ask for help early. Lecturers and tutors often offer office hours where students can ask questions about content or feedback. Academic advisors or personal tutors can help you understand options such as resits, extensions or changes to your study load. Many universities also offer study skills, writing or mathematics support and peer study groups. If personal circumstances such as illness, family problems or financial difficulties have affected your studies, ask your faculty about the procedure for reporting mitigating or extenuating circumstances. Deadlines and evidence requirements are set by each university, so check the official information or ask an advisor. A single poor result does not define your ability. Treat it as information about what to change, and seek support rather than trying to manage alone.\n\nSTUDENT QUESTION:\nI keep putting things off and my deadlines are piling up.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 3.63
+  },
+  "OT1_ontology": {
+    "mode": "ontology",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:52:44",
+    "original_query": "I keep putting things off and my deadlines are piling up.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "I keep putting things off and my deadlines are piling up. (procrastination; break tasks into steps; timed work sessions; mini deadlines; motivation; time management; calendar deadlines; urgent important matrix)",
+    "concerns": [
+      {
+        "concern": "Procrastination",
+        "class": "TimeManagementConcern",
+        "risk": "low",
+        "method": "keyword",
+        "matched": [
+          "putting things off"
+        ],
+        "score": 3.0
+      },
+      {
+        "concern": "PoorTimeManagement",
+        "class": "TimeManagementConcern",
+        "risk": "low",
+        "method": "keyword",
+        "matched": [
+          "deadlines"
+        ],
+        "score": 1.0
+      }
+    ],
+    "relationships": [
+      "Procrastination --rdf:type--> TimeManagementConcern",
+      "Procrastination --supportedBy--> KB03",
+      "Procrastination --supportedBy--> KB04",
+      "Procrastination --recommendsResource--> StudySkillsSupport",
+      "Procrastination --recommendsResource--> PeerMentoring",
+      "Procrastination --relatedTo--> PoorTimeManagement",
+      "PoorTimeManagement --rdf:type--> TimeManagementConcern",
+      "PoorTimeManagement --supportedBy--> KB03",
+      "PoorTimeManagement --supportedBy--> KB04",
+      "PoorTimeManagement --supportedBy--> KB06",
+      "PoorTimeManagement --recommendsResource--> StudySkillsSupport",
+      "PoorTimeManagement --requiresReferral--> AcademicAdvisingService",
+      "PoorTimeManagement --relatedTo--> Procrastination",
+      "PoorTimeManagement --relatedTo--> FallingBehind"
+    ],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.7122474479675293,
+        "chunk_id": "KB04-C02",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "category": "time_management",
+        "similarity": 0.6322474479675293,
+        "ontology_linked": true,
+        "text": "are studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add accountability. Notice unhelpful thoughts such as \"I must make this perfect\" or \"I work better under pressure\" and replace"
+      },
+      {
+        "rank": 2,
+        "score": 0.7022652792930603,
+        "chunk_id": "KB04-C01",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "category": "time_management",
+        "similarity": 0.6222652792930603,
+        "ontology_linked": true,
+        "text": "Procrastination means repeatedly delaying work even when we know the delay will cause problems. It is very common among students and is often linked to tasks feeling too large, unclear, boring or stressful, or to fear of not doing well. Break large assignments into small, specific steps, for example"
+      },
+      {
+        "rank": 3,
+        "score": 0.6000917720794677,
+        "chunk_id": "KB06-C02",
+        "doc_id": "KB06",
+        "title": "Creating a Weekly Study Plan",
+        "category": "study_planning",
+        "similarity": 0.5200917720794678,
+        "ontology_linked": true,
+        "text": "and social time. A plan that leaves no free time is unlikely to be followed. Keep some flexible time for unexpected tasks. At the end of each week, review what worked and what did not, then adjust the next week's plan. If you repeatedly cannot complete your plan, the plan may be unrealistic, or ther"
+      },
+      {
+        "rank": 4,
+        "score": 0.5941471624374389,
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "category": "time_management",
+        "similarity": 0.514147162437439,
+        "ontology_linked": true,
+        "text": "much time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking"
+      },
+      {
+        "rank": 5,
+        "score": 0.582131700515747,
+        "chunk_id": "KB03-C01",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "category": "time_management",
+        "similarity": 0.5021317005157471,
+        "ontology_linked": true,
+        "text": "University study requires students to manage their own time across lectures, independent study, assignments, part-time work and personal life. A few habits make this much easier. At the start of each semester, record all assessment deadlines in one calendar or year planner. Then plan a standard week"
+      }
+    ],
+    "best_similarity": 0.6322,
+    "threshold": 0.36,
+    "referrals": [],
+    "institutional_fact_request": false,
+    "decision": "answer",
+    "answer": "I can see that you're feeling overwhelmed with your deadlines piling up, and you're struggling to get started on your tasks. \n\nHere are some practical tips that might help you overcome procrastination and build motivation: \n\n1. Break down large tasks into smaller, manageable steps, as suggested in [S2]. For example, if you have a big assignment due soon, start by finding three sources, writing an introduction outline, and drafting one section. This will help you make progress and build momentum.\n2. Set personal mini-deadlines earlier than the official deadline, and reward yourself when you meet them, as recommended in [S1]. This will help you stay on track and motivated.\n3. Remove distractions by silencing notifications, closing unused browser tabs, and telling others when you're studying, as suggested in [S2]. Create a conducive study environment that helps you focus.\n4. Use short, timed work sessions, such as 25 minutes of focused work followed by a 5-minute break, as suggested in [S2]. This technique is called the Pomodoro Technique, and it can help you stay focused and avoid burnout.\n\nRemember, progress matters more than perfection, as mentioned in [S1]. Don't be too hard on yourself if you don't complete everything on your to-do list. Take breaks, and come back to your tasks when you feel refreshed.\n\nIf you're consistently struggling with procrastination and feeling overwhelmed, consider talking to an academic advisor or a study skills adviser for additional support. They can help you identify underlying issues and provide personalized guidance to help you manage your time and stay on track.\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB04-C02",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "similarity": 0.6322
+      },
+      {
+        "label": "S2",
+        "chunk_id": "KB04-C01",
+        "doc_id": "KB04",
+        "title": "Overcoming Procrastination and Building Motivation",
+        "similarity": 0.6223
+      },
+      {
+        "label": "S3",
+        "chunk_id": "KB06-C02",
+        "doc_id": "KB06",
+        "title": "Creating a Weekly Study Plan",
+        "similarity": 0.5201
+      },
+      {
+        "label": "S4",
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "similarity": 0.5141
+      },
+      {
+        "label": "S5",
+        "chunk_id": "KB03-C01",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "similarity": 0.5021
+      }
+    ],
+    "cited_labels": [
+      "S1",
+      "S2"
+    ],
+    "llm_time_s": 5.21,
+    "llm_tokens_per_s": 70.6,
+    "prompt": "ONTOLOGY KNOWLEDGE:\n- Detected concern: Procrastination (class TimeManagementConcern, risk level low)\n  Related concerns: PoorTimeManagement\n  Recommended resources: Study skills and academic writing support; Peer mentoring and study groups\n- Detected concern: PoorTimeManagement (class TimeManagementConcern, risk level low)\n  Related concerns: Procrastination, FallingBehind\n  Recommended resources: Study skills and academic writing support\n  Referral services: Academic advisor / personal tutor\n\nEVIDENCE:\n[S1] (KB04 - Overcoming Procrastination and Building Motivation)\nare studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add accountability. Notice unhelpful thoughts such as \"I must make this perfect\" or \"I work better under pressure\" and replace them with realistic goals. Progress matters more than perfection. If procrastination is linked to feeling low, anxious or overwhelmed for a long period, or if you are falling seriously behind, talk to an academic advisor, a study skills adviser or the student counselling service.\n\n[S2] (KB04 - Overcoming Procrastination and Building Motivation)\nProcrastination means repeatedly delaying work even when we know the delay will cause problems. It is very common among students and is often linked to tasks feeling too large, unclear, boring or stressful, or to fear of not doing well. Break large assignments into small, specific steps, for example: find three sources, write the introduction outline, draft one section. Starting with an easier part builds momentum. Some students prefer to tackle the most awkward task first thing in the day so that the rest of the day feels easier. Use short, timed work sessions such as 25 minutes of focused work followed by a 5-minute break. Remove distractions by silencing notifications, closing unused browser tabs and telling others when you are studying. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them. Studying with a friend or in a group at agreed times can add\n\n[S3] (KB06 - Creating a Weekly Study Plan)\nand social time. A plan that leaves no free time is unlikely to be followed. Keep some flexible time for unexpected tasks. At the end of each week, review what worked and what did not, then adjust the next week's plan. If you repeatedly cannot complete your plan, the plan may be unrealistic, or there may be underlying difficulties worth discussing with an academic advisor or study skills adviser.\n\n[S4] (KB03 - Time Management for University Students)\nmuch time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking tasks for the times when you are most alert. Set a daily start and finish time for study, build in free time each day, and keep at least one day per week mostly free. Use calendar reminders for deadlines and appointments. If you consistently cannot fit everything in, talk to your academic advisor or personal tutor about workload, deadlines or study options.\n\n[S5] (KB03 - Time Management for University Students)\nUniversity study requires students to manage their own time across lectures, independent study, assignments, part-time work and personal life. A few habits make this much easier. At the start of each semester, record all assessment deadlines in one calendar or year planner. Then plan a standard week that includes lectures, independent study blocks, work shifts, travel, meals, exercise and rest. Some universities suggest that a full-time student plans around 35 hours per week for study in total, including contact hours. Keep a to-do list for each module and rank tasks by priority. An urgent-important matrix helps: do urgent and important tasks first, schedule important but not urgent tasks, and reduce or delegate tasks that are neither. Be realistic about how much time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods,\n\nSTUDENT QUESTION:\nI keep putting things off and my deadlines are piling up.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 5.29
+  },
+  "OT2_standard": {
+    "mode": "standard",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:52:49",
+    "original_query": "For the past few weeks I have felt low and empty most days and I've lost interest in things.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "For the past few weeks I have felt low and empty most days and I've lost interest in things.",
+    "concerns": [],
+    "relationships": [],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.4489022493362427,
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.4489022493362427,
+        "ontology_linked": false,
+        "text": "Starting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends"
+      },
+      {
+        "rank": 2,
+        "score": 0.43412256240844727,
+        "chunk_id": "KB08-C02",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "category": "general_wellbeing",
+        "similarity": 0.43412256240844727,
+        "ontology_linked": false,
+        "text": "early signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and breaking problems into smaller steps can help. Seek support early: if stress, worry or low mood continue for more than a couple of weeks or st"
+      },
+      {
+        "rank": 3,
+        "score": 0.3666171431541443,
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "category": "professional_referrals",
+        "similarity": 0.3666171431541443,
+        "ontology_linked": false,
+        "text": "Self-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any"
+      },
+      {
+        "rank": 4,
+        "score": 0.3600651025772095,
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "category": "time_management",
+        "similarity": 0.3600651025772095,
+        "ontology_linked": false,
+        "text": "much time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking"
+      },
+      {
+        "rank": 5,
+        "score": 0.3584195077419281,
+        "chunk_id": "KB07-C02",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.3584195077419281,
+        "ontology_linked": false,
+        "text": "cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many other students feel the same way, even if they do not show it. Be patient: frien"
+      }
+    ],
+    "best_similarity": 0.4489,
+    "threshold": 0.36,
+    "referrals": [],
+    "institutional_fact_request": false,
+    "decision": "answer",
+    "answer": "I'm so sorry to hear that you're feeling low and empty most days and have lost interest in things. It's completely normal to feel this way, especially during the transition to university life [S1]. However, if these feelings persist for more than a couple of weeks, it's essential to seek support from a qualified professional.\n\nHere are some steps you can take to help manage your feelings:\n\n1. **Reach out to the university counselling or wellbeing service**: They can provide you with confidential support and guidance to help you cope with your emotions [S2, S3].\n2. **Talk to an academic advisor**: They can help you contact the right service and may also help with academic arrangements while you get support [S3].\n3. **Prioritize self-care**: Make time for activities that bring you joy and relaxation, such as spending time outdoors, practicing slow breathing, or engaging in hobbies [S2].\n4. **Break tasks into smaller steps**: If you're feeling overwhelmed, try breaking down your tasks into smaller, manageable chunks, and schedule them into your daily routine [S4].\n\nRemember, it's okay to ask for help, and there are people who care about you and want to support you. Don't hesitate to reach out to the university services or a trusted friend or family member for support.\n\nPlease note that while I can offer general guidance, I'm not a substitute for professional help. If you're struggling with your mental health, it's essential to seek support from a qualified professional.\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "similarity": 0.4489
+      },
+      {
+        "label": "S2",
+        "chunk_id": "KB08-C02",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "similarity": 0.4341
+      },
+      {
+        "label": "S3",
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "similarity": 0.3666
+      },
+      {
+        "label": "S4",
+        "chunk_id": "KB03-C02",
+        "doc_id": "KB03",
+        "title": "Time Management for University Students",
+        "similarity": 0.3601
+      }
+    ],
+    "cited_labels": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "llm_time_s": 4.89,
+    "llm_tokens_per_s": 69.1,
+    "prompt": "ONTOLOGY KNOWLEDGE:\nNone (no ontology concept detected or standard RAG mode).\n\nEVIDENCE:\n[S1] (KB07 - Adjusting to University Life, Homesickness and Loneliness)\nStarting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends and familiar routines, is common, especially in the first weeks and months. Feelings of loneliness are also common, even when surrounded by other people. These feelings usually reduce as new routines and friendships develop. Helpful steps include creating a regular daily routine, keeping in touch with family and friends at home while also investing time in the new environment, and personalising your living space. Join student societies, clubs, sports, religious or cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many\n\n[S2] (KB08 - General Student Wellbeing and Healthy Routines)\nearly signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and breaking problems into smaller steps can help. Seek support early: if stress, worry or low mood continue for more than a couple of weeks or start to affect daily life and study, speak to a university counsellor, a doctor or another qualified professional.\n\n[S3] (KB12 - When and How to Seek Professional Help)\nSelf-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any of the following for two weeks or more: persistent low mood, sadness or emptiness; loss of interest or pleasure in activities you usually enjoy; ongoing anxiety, worry or panic attacks; major changes in sleep or appetite; feeling hopeless or worthless; difficulty functioning in daily life or attending classes; or relying on alcohol or other substances to cope. Ways to access professional help include the university counselling or wellbeing service, the university medical centre or a doctor, and national mental health helplines. An academic advisor can also help you contact the right service and may help with academic arrangements while you get support. When you contact a service, it can\n\n[S4] (KB03 - Time Management for University Students)\nmuch time is actually available, especially if you work part-time or have family responsibilities. Allow gaps for social life and for days when motivation is low. Use short spare periods, such as commuting or waiting between lectures, for small tasks like reviewing notes. Schedule demanding thinking tasks for the times when you are most alert. Set a daily start and finish time for study, build in free time each day, and keep at least one day per week mostly free. Use calendar reminders for deadlines and appointments. If you consistently cannot fit everything in, talk to your academic advisor or personal tutor about workload, deadlines or study options.\n\nSTUDENT QUESTION:\nFor the past few weeks I have felt low and empty most days and I've lost interest in things.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 4.91
+  },
+  "OT2_ontology": {
+    "mode": "ontology",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:52:54",
+    "original_query": "For the past few weeks I have felt low and empty most days and I've lost interest in things.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "For the past few weeks I have felt low and empty most days and I've lost interest in things. (seek professional help; persistent low mood; counselling service; doctor; helpline)",
+    "concerns": [
+      {
+        "concern": "PersistentLowMood",
+        "class": "EmotionalDistressConcern",
+        "risk": "moderate",
+        "method": "keyword",
+        "matched": [
+          "felt low",
+          "lost interest"
+        ],
+        "score": 4.0
+      }
+    ],
+    "relationships": [
+      "PersistentLowMood --rdf:type--> EmotionalDistressConcern",
+      "PersistentLowMood --supportedBy--> KB10",
+      "PersistentLowMood --supportedBy--> KB12",
+      "PersistentLowMood --supportedBy--> KB13",
+      "PersistentLowMood --recommendsResource--> WellbeingSelfCare",
+      "PersistentLowMood --requiresReferral--> UniversityCounsellingService",
+      "PersistentLowMood --requiresReferral--> MedicalPractitioner",
+      "PersistentLowMood --requiresReferral--> NationalMentalHealthHelpline1926",
+      "PersistentLowMood --relatedTo--> Loneliness",
+      "PersistentLowMood --relatedTo--> GeneralStress",
+      "PersistentLowMood --relatedTo--> CrisisRisk"
+    ],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.560262815952301,
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "category": "professional_referrals",
+        "similarity": 0.480262815952301,
+        "ontology_linked": true,
+        "text": "Self-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any"
+      },
+      {
+        "rank": 2,
+        "score": 0.48197177052497864,
+        "chunk_id": "KB08-C02",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "category": "general_wellbeing",
+        "similarity": 0.48197177052497864,
+        "ontology_linked": false,
+        "text": "early signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and breaking problems into smaller steps can help. Seek support early: if stress, worry or low mood continue for more than a couple of weeks or st"
+      },
+      {
+        "rank": 3,
+        "score": 0.42635943174362184,
+        "chunk_id": "KB12-C02",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "category": "professional_referrals",
+        "similarity": 0.3463594317436218,
+        "ontology_linked": true,
+        "text": "health helplines. An academic advisor can also help you contact the right service and may help with academic arrangements while you get support. When you contact a service, it can help to describe what you have been experiencing, how long it has lasted and how it affects your daily life and studies."
+      },
+      {
+        "rank": 4,
+        "score": 0.40164297819137573,
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.40164297819137573,
+        "ontology_linked": false,
+        "text": "Starting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends"
+      },
+      {
+        "rank": 5,
+        "score": 0.3677698075771332,
+        "chunk_id": "KB08-C01",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "category": "general_wellbeing",
+        "similarity": 0.3677698075771332,
+        "ontology_linked": false,
+        "text": "Wellbeing affects concentration, memory, motivation and academic performance. Busy semesters can make it easy to neglect basic health habits, but small routines make a significant difference. Sleep: aim for a regular sleep and wake time. Avoid studying late into the night as a routine, because tired"
+      }
+    ],
+    "best_similarity": 0.482,
+    "threshold": 0.36,
+    "referrals": [
+      {
+        "id": "UniversityCounsellingService",
+        "title": "University student counselling service",
+        "contact": null,
+        "verification": "Generic - confirm details with your own university"
+      },
+      {
+        "id": "MedicalPractitioner",
+        "title": "Doctor or university medical centre",
+        "contact": null,
+        "verification": "Generic - confirm details with your own university"
+      },
+      {
+        "id": "NationalMentalHealthHelpline1926",
+        "title": "1926 National Mental Health Helpline (Sri Lanka)",
+        "contact": "Call or text 1926 (listed as 24/7)",
+        "verification": "Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use"
+      }
+    ],
+    "institutional_fact_request": false,
+    "decision": "answer_with_referral",
+    "answer": "I'm so sorry to hear that you've been feeling low and empty most days, and that you've lost interest in things. It sounds like you're experiencing some emotional distress, and I want to support you in finding ways to cope.\n\nFirstly, please know that you're not alone in feeling this way, and it's okay to reach out for help. According to [S1], if you notice any of the following symptoms for two weeks or more, it's a good idea to seek professional help. Your feelings of persistent low mood and loss of interest in activities you usually enjoy are definitely worth exploring further.\n\nIn the meantime, here are some general self-care strategies that might help: [S2] suggests that short relaxation activities, such as slow breathing, time outdoors, and breaking problems into smaller steps, can help manage stress and improve your mood. You might also find it helpful to establish a regular daily routine, which can help you feel more grounded and in control.\n\nAdditionally, [S3] reminds us that it's normal to feel homesick and lonely when starting university, but with time and effort, these feelings usually reduce. Creating a regular daily routine, keeping in touch with family and friends, and investing time in new activities and social connections can all help.\n\nLastly, [S4] highlights the importance of taking care of your physical and emotional wellbeing. Make sure you're getting enough sleep, eating regular, balanced meals, and staying hydrated. Regular physical activity, such as walking or stretching, can also help reduce stress and improve your mood.\n\nRemember, you don't have to face this alone. If you're feeling overwhelmed or struggling to cope, consider reaching out to a university counsellor, a doctor, or another qualified professional for support. They can help you develop a plan to manage your symptoms and improve your overall wellbeing.\n\nIf you need immediate support, you can also contact the 1926 National Mental Health Helpline in Sri Lanka, which is available 24/7.\n\nBecause what you describe may need more support than general guidance, please consider: University student counselling service; Doctor or university medical centre; 1926 National Mental Health Helpline (Sri Lanka) (Call or text 1926 (listed as 24/7)).\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "similarity": 0.4803
+      },
+      {
+        "label": "S2",
+        "chunk_id": "KB08-C02",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "similarity": 0.482
+      },
+      {
+        "label": "S3",
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "similarity": 0.4016
+      },
+      {
+        "label": "S4",
+        "chunk_id": "KB08-C01",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "similarity": 0.3678
+      }
+    ],
+    "cited_labels": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "llm_time_s": 6.38,
+    "llm_tokens_per_s": 68.1,
+    "prompt": "ONTOLOGY KNOWLEDGE:\n- Detected concern: PersistentLowMood (class EmotionalDistressConcern, risk level moderate)\n  Related concerns: Loneliness, GeneralStress, CrisisRisk\n  Recommended resources: Self-care routines\n  Referral services: University student counselling service; Doctor or university medical centre; 1926 National Mental Health Helpline (Sri Lanka) (Call or text 1926 (listed as 24/7))\n\nEVIDENCE:\n[S1] (KB12 - When and How to Seek Professional Help)\nSelf-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any of the following for two weeks or more: persistent low mood, sadness or emptiness; loss of interest or pleasure in activities you usually enjoy; ongoing anxiety, worry or panic attacks; major changes in sleep or appetite; feeling hopeless or worthless; difficulty functioning in daily life or attending classes; or relying on alcohol or other substances to cope. Ways to access professional help include the university counselling or wellbeing service, the university medical centre or a doctor, and national mental health helplines. An academic advisor can also help you contact the right service and may help with academic arrangements while you get support. When you contact a service, it can\n\n[S2] (KB08 - General Student Wellbeing and Healthy Routines)\nearly signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and breaking problems into smaller steps can help. Seek support early: if stress, worry or low mood continue for more than a couple of weeks or start to affect daily life and study, speak to a university counsellor, a doctor or another qualified professional.\n\n[S3] (KB07 - Adjusting to University Life, Homesickness and Loneliness)\nStarting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends and familiar routines, is common, especially in the first weeks and months. Feelings of loneliness are also common, even when surrounded by other people. These feelings usually reduce as new routines and friendships develop. Helpful steps include creating a regular daily routine, keeping in touch with family and friends at home while also investing time in the new environment, and personalising your living space. Join student societies, clubs, sports, religious or cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many\n\n[S4] (KB08 - General Student Wellbeing and Healthy Routines)\nWellbeing affects concentration, memory, motivation and academic performance. Busy semesters can make it easy to neglect basic health habits, but small routines make a significant difference. Sleep: aim for a regular sleep and wake time. Avoid studying late into the night as a routine, because tiredness reduces concentration and retention. Reduce screen use and caffeine before bed. Food and water: eat regular, balanced meals and drink enough water, particularly during intense study periods. Physical activity: regular movement, such as walking, cycling, sport or stretching, can reduce stress, improve mood and support better sleep. Balance and connection: plan time for hobbies, rest and social contact each week. Talking to friends, family or classmates helps put pressures in perspective. Managing stress: notice early signs of stress such as irritability, poor sleep, headaches or difficulty concentrating. Short relaxation activities, slow breathing, time outdoors and breaking problems into smaller steps can help. Seek support\n\nSTUDENT QUESTION:\nFor the past few weeks I have felt low and empty most days and I've lost interest in things.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 6.43
+  },
+  "OT3_standard": {
+    "mode": "standard",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:53:00",
+    "original_query": "I miss my family a lot since moving into the hostel.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "I miss my family a lot since moving into the hostel.",
+    "concerns": [],
+    "relationships": [],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.3908766508102417,
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.3908766508102417,
+        "ontology_linked": false,
+        "text": "Starting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends"
+      },
+      {
+        "rank": 2,
+        "score": 0.2865431606769562,
+        "chunk_id": "KB07-C02",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.2865431606769562,
+        "ontology_linked": false,
+        "text": "cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many other students feel the same way, even if they do not show it. Be patient: frien"
+      },
+      {
+        "rank": 3,
+        "score": 0.22654618322849274,
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "category": "professional_referrals",
+        "similarity": 0.22654618322849274,
+        "ontology_linked": false,
+        "text": "Self-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any"
+      },
+      {
+        "rank": 4,
+        "score": 0.2121226042509079,
+        "chunk_id": "KB06-C02",
+        "doc_id": "KB06",
+        "title": "Creating a Weekly Study Plan",
+        "category": "study_planning",
+        "similarity": 0.2121226042509079,
+        "ontology_linked": false,
+        "text": "and social time. A plan that leaves no free time is unlikely to be followed. Keep some flexible time for unexpected tasks. At the end of each week, review what worked and what did not, then adjust the next week's plan. If you repeatedly cannot complete your plan, the plan may be unrealistic, or ther"
+      },
+      {
+        "rank": 5,
+        "score": 0.21195483207702637,
+        "chunk_id": "KB05-C01",
+        "doc_id": "KB05",
+        "title": "Academic Difficulties: Falling Behind or Failing an Assessment",
+        "category": "academic_difficulties",
+        "similarity": 0.21195483207702637,
+        "ontology_linked": false,
+        "text": "Many students experience academic difficulties at some point, such as falling behind with coursework, struggling to understand a subject, or receiving a low mark or a fail in an assessment. These situations are usually recoverable if action is taken early. First, find out exactly where you stand. Re"
+      }
+    ],
+    "best_similarity": 0.3909,
+    "threshold": 0.36,
+    "referrals": [],
+    "institutional_fact_request": false,
+    "decision": "answer",
+    "answer": "I can imagine how difficult it must be to be away from your family for the first time. It's completely normal to feel homesick and miss them a lot. [S1] suggests that feelings of loneliness are common, even when surrounded by other people, and that it's normal to feel this way, especially in the first weeks and months. \n\nHere are a few things that might help you cope with feeling homesick: \n\n1. Creating a regular daily routine can help you feel more grounded and secure. Try to establish a daily schedule that includes time for studying, relaxation, and socializing.\n2. Keeping in touch with your family and friends back home can help you feel more connected to them, even if you're physically far away. Make an effort to call or video chat with them regularly.\n3. Investing time in your new environment and getting involved in activities you enjoy can help you build new friendships and a sense of belonging. Joining student societies, clubs, or volunteering activities related to your interests can be a great way to meet like-minded people.\n4. Remembering that it's okay to take time to adjust to your new surroundings can help you feel more at ease. It's normal for feelings of loneliness to decrease as you settle into your new routine and make new connections.\n\nRemember, it's okay to feel homesick, and it's not a sign of weakness. With time and effort, you can build a new life and make new connections that will help you feel more at home.\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "similarity": 0.3909
+      }
+    ],
+    "cited_labels": [
+      "S1"
+    ],
+    "llm_time_s": 4.71,
+    "llm_tokens_per_s": 68.5,
+    "prompt": "ONTOLOGY KNOWLEDGE:\nNone (no ontology concept detected or standard RAG mode).\n\nEVIDENCE:\n[S1] (KB07 - Adjusting to University Life, Homesickness and Loneliness)\nStarting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends and familiar routines, is common, especially in the first weeks and months. Feelings of loneliness are also common, even when surrounded by other people. These feelings usually reduce as new routines and friendships develop. Helpful steps include creating a regular daily routine, keeping in touch with family and friends at home while also investing time in the new environment, and personalising your living space. Join student societies, clubs, sports, religious or cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many\n\nSTUDENT QUESTION:\nI miss my family a lot since moving into the hostel.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 4.73
+  },
+  "OT3_ontology": {
+    "mode": "ontology",
+    "model": "llama3.2:3b",
+    "timestamp": "2026-12-19T07:53:05",
+    "original_query": "I miss my family a lot since moving into the hostel.",
+    "redactions": [],
+    "risk": {
+      "level": "none",
+      "matched_patterns": []
+    },
+    "search_query": "I miss my family a lot since moving into the hostel. (homesickness; adjusting to university; settling in; routine; join societies)",
+    "concerns": [
+      {
+        "concern": "Homesickness",
+        "class": "AdjustmentConcern",
+        "risk": "low",
+        "method": "keyword",
+        "matched": [
+          "miss my family",
+          "hostel"
+        ],
+        "score": 4.0
+      }
+    ],
+    "relationships": [
+      "Homesickness --rdf:type--> AdjustmentConcern",
+      "Homesickness --supportedBy--> KB07",
+      "Homesickness --supportedBy--> KB10",
+      "Homesickness --recommendsResource--> StudentSocieties",
+      "Homesickness --recommendsResource--> PeerMentoring",
+      "Homesickness --relatedTo--> Loneliness"
+    ],
+    "retrieved": [
+      {
+        "rank": 1,
+        "score": 0.6619859504699707,
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.5819859504699707,
+        "ontology_linked": true,
+        "text": "Starting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends"
+      },
+      {
+        "rank": 2,
+        "score": 0.48843075513839723,
+        "chunk_id": "KB07-C02",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "category": "university_adjustment",
+        "similarity": 0.4084307551383972,
+        "ontology_linked": true,
+        "text": "cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many other students feel the same way, even if they do not show it. Be patient: frien"
+      },
+      {
+        "rank": 3,
+        "score": 0.343588650226593,
+        "chunk_id": "KB08-C01",
+        "doc_id": "KB08",
+        "title": "General Student Wellbeing and Healthy Routines",
+        "category": "general_wellbeing",
+        "similarity": 0.343588650226593,
+        "ontology_linked": false,
+        "text": "Wellbeing affects concentration, memory, motivation and academic performance. Busy semesters can make it easy to neglect basic health habits, but small routines make a significant difference. Sleep: aim for a regular sleep and wake time. Avoid studying late into the night as a routine, because tired"
+      },
+      {
+        "rank": 4,
+        "score": 0.32401299476623535,
+        "chunk_id": "KB12-C01",
+        "doc_id": "KB12",
+        "title": "When and How to Seek Professional Help",
+        "category": "professional_referrals",
+        "similarity": 0.32401299476623535,
+        "ontology_linked": false,
+        "text": "Self-help strategies are useful for everyday stress, but some situations need support from a qualified professional such as a counsellor, psychologist, doctor or psychiatrist. An informational chatbot cannot diagnose conditions or provide therapy. Consider seeking professional help if you notice any"
+      },
+      {
+        "rank": 5,
+        "score": 0.32275419116020204,
+        "chunk_id": "KB10-C01",
+        "doc_id": "KB10",
+        "title": "Student Counselling Services: What They Offer and How to Access Them",
+        "category": "counselling_services",
+        "similarity": 0.24275419116020203,
+        "ontology_linked": true,
+        "text": "Many universities provide a student counselling or wellbeing service staffed by trained counsellors. Services vary between institutions, so students should check their own university website, student handbook or student affairs office for exact details, opening hours and how to book. Counselling off"
+      }
+    ],
+    "best_similarity": 0.582,
+    "threshold": 0.36,
+    "referrals": [],
+    "institutional_fact_request": false,
+    "decision": "answer",
+    "answer": "I can see that you're feeling homesick and missing your family a lot since moving into the hostel. It's completely normal to feel this way, especially in the first weeks and months of university life [S1]. \n\nHere are some helpful steps you can take to cope with your feelings:\n\n1. Create a regular daily routine: Try to establish a daily schedule that includes time for studying, relaxation, and socializing. This can help you feel more grounded and secure [S1].\n2. Keep in touch with family and friends at home: Regular phone calls, video chats, or messaging can help you stay connected to loved ones and feel more at ease [S1].\n3. Invest time in the new environment: Get involved in student societies, clubs, or volunteering activities related to your interests. This can help you meet new people and build friendships [S1].\n4. Personalise your living space: Make your hostel room feel like home by adding personal touches, such as photos, mementos, or favourite items. This can help you feel more comfortable and relaxed [S1].\n\nRemember, it's okay to feel homesick, and it's not uncommon for students to feel this way, even if they don't show it [S2]. Be patient, and try to focus on building new connections and experiences. If your feelings of homesickness or loneliness persist, don't hesitate to reach out to a student mentor, academic advisor, or the university counselling service for support.\n\nNote: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.",
+    "sources": [
+      {
+        "label": "S1",
+        "chunk_id": "KB07-C01",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "similarity": 0.582
+      },
+      {
+        "label": "S2",
+        "chunk_id": "KB07-C02",
+        "doc_id": "KB07",
+        "title": "Adjusting to University Life, Homesickness and Loneliness",
+        "similarity": 0.4084
+      }
+    ],
+    "cited_labels": [
+      "S1",
+      "S2"
+    ],
+    "llm_time_s": 4.74,
+    "llm_tokens_per_s": 66.2,
+    "prompt": "ONTOLOGY KNOWLEDGE:\n- Detected concern: Homesickness (class AdjustmentConcern, risk level low)\n  Related concerns: Loneliness\n  Recommended resources: Student clubs and societies; Peer mentoring and study groups\n\nEVIDENCE:\n[S1] (KB07 - Adjusting to University Life, Homesickness and Loneliness)\nStarting university is a major change. Students may move away from home, live in a hostel or shared accommodation, manage money independently and adapt to new ways of teaching and learning. It is normal to feel excited and uncertain at the same time. Homesickness, which means missing family, friends and familiar routines, is common, especially in the first weeks and months. Feelings of loneliness are also common, even when surrounded by other people. These feelings usually reduce as new routines and friendships develop. Helpful steps include creating a regular daily routine, keeping in touch with family and friends at home while also investing time in the new environment, and personalising your living space. Join student societies, clubs, sports, religious or cultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many\n\n[S2] (KB07 - Adjusting to University Life, Homesickness and Loneliness)\ncultural groups, or volunteering activities related to your interests; these are natural ways to meet people. Attend orientation events, introduce yourself to classmates and suggest studying together. Remember that many other students feel the same way, even if they do not show it. Be patient: friendships often take time to form. University teaching may involve more independent learning than school. Ask lecturers or tutors questions, use the library and learning resources, and seek help early if you are unsure what is expected. If homesickness or loneliness continues for several weeks, makes it hard to attend classes, or is accompanied by persistent low mood, talk to someone you trust, such as a student mentor, academic advisor or the university counselling service.\n\nSTUDENT QUESTION:\nI miss my family a lot since moving into the hostel.\n\nWrite the answer now, following all rules and citing evidence labels.",
+    "total_time_s": 4.8
+  }
+}

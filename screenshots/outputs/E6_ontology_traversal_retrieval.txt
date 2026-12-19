@@ -1,0 +1,38 @@
+# Evidence: E6_ontology_traversal_retrieval
+# Captured: 2026-12-19T07:52:22 | Google Colab
+
+Query: I keep putting things off and my deadlines are piling up
+
+Detected concern(s): [('Procrastination', 'TimeManagementConcern', 'keyword'), ('PoorTimeManagement', 'TimeManagementConcern', 'keyword')]
+Ontology relationships used:
+    Procrastination --rdf:type--> TimeManagementConcern
+    Procrastination --supportedBy--> KB03
+    Procrastination --supportedBy--> KB04
+    Procrastination --recommendsResource--> StudySkillsSupport
+    Procrastination --recommendsResource--> PeerMentoring
+    Procrastination --relatedTo--> PoorTimeManagement
+    PoorTimeManagement --rdf:type--> TimeManagementConcern
+    PoorTimeManagement --supportedBy--> KB03
+    PoorTimeManagement --supportedBy--> KB04
+    PoorTimeManagement --supportedBy--> KB06
+    PoorTimeManagement --recommendsResource--> StudySkillsSupport
+    PoorTimeManagement --requiresReferral--> AcademicAdvisingService
+    PoorTimeManagement --relatedTo--> Procrastination
+    PoorTimeManagement --relatedTo--> FallingBehind
+
+Expanded query: I keep putting things off and my deadlines are piling up (procrastination; break tasks into steps; timed work sessions; mini deadlines; motivation; time management; calendar deadlines; urgent important matrix)
+
+STANDARD RAG top-5:
+   #1 KB04-C02  sim=0.5997 rank_score=0.5997  Overcoming Procrastination and Building Motivation
+   #2 KB04-C01  sim=0.5277 rank_score=0.5277  Overcoming Procrastination and Building Motivation
+   #3 KB06-C02  sim=0.4969 rank_score=0.4969  Creating a Weekly Study Plan
+   #4 KB03-C02  sim=0.4825 rank_score=0.4825  Time Management for University Students
+   #5 KB05-C02  sim=0.4246 rank_score=0.4246  Academic Difficulties: Falling Behind or Failing an Assessment
+
+ONTOLOGY-ENHANCED RAG top-5:
+   #1 KB04-C02  sim=0.6187 rank_score=0.6987 [ontology-linked +boost]  Overcoming Procrastination and Building Motivation
+   #2 KB04-C01  sim=0.6184 rank_score=0.6984 [ontology-linked +boost]  Overcoming Procrastination and Building Motivation
+   #3 KB06-C02  sim=0.5206 rank_score=0.6006 [ontology-linked +boost]  Creating a Weekly Study Plan
+   #4 KB03-C02  sim=0.5084 rank_score=0.5884 [ontology-linked +boost]  Time Management for University Students
+   #5 KB03-C01  sim=0.5083 rank_score=0.5883 [ontology-linked +boost]  Time Management for University Students
+

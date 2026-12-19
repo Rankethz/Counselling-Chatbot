@@ -1,0 +1,12 @@
+{
+  "corpus_hash": "6a684b11506e9a519d1e11bc8273db63241d1d8b",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 150,
+  "chunk_overlap": 30,
+  "num_chunks": 26,
+  "chunk_ids_hash": "a7193d1e7f648ba9898d17175f1595d1ebeb1d0a",
+  "built_at": "2026-12-19T07:52:17",
+  "build_seconds": 1.02,
+  "index_type": "IndexFlatIP",
+  "dimension": 384
+}

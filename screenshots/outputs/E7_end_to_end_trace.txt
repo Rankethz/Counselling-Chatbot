@@ -1,0 +1,102 @@
+# Evidence: E7_end_to_end_trace
+# Captured: 2026-12-19T07:52:40 | Google Colab
+
+====================================================================================================
+STUDENT QUERY        : I failed my first statistics assignment and I'm worried about failing the module. What should I do?
+Mode                 : ontology
+1. Privacy redactions: none
+2. Risk screening    : none
+3. Ontology concepts : [('FailedAssessment', 'AcademicDifficultyConcern', 'keyword')]
+       FailedAssessment --rdf:type--> AcademicDifficultyConcern
+       FailedAssessment --supportedBy--> KB05
+       FailedAssessment --supportedBy--> KB09
+       FailedAssessment --recommendsResource--> StudySkillsSupport
+       FailedAssessment --requiresReferral--> AcademicAdvisingService
+       FailedAssessment --relatedTo--> FallingBehind
+4. Search query      : I failed my first statistics assignment and I'm worried about failing the module. What should I do? (failed assessment; feedback; resit options; recovery plan; academic advisor)
+5. Retrieved chunks  : (threshold 0.36)
+       #1 KB05-C01  similarity=0.5633 rank_score=0.6433 linked=True  Academic Difficulties: Falling Behind or Failing an Assessment
+       #2 KB09-C02  similarity=0.4171 rank_score=0.4971 linked=True  Academic Advising and Personal Tutors
+       #3 KB05-C02  similarity=0.3942 rank_score=0.4742 linked=True  Academic Difficulties: Falling Behind or Failing an Assessment
+       #4 KB06-C01  similarity=0.3490 rank_score=0.3490 linked=False  Creating a Weekly Study Plan
+       #5 KB09-C01  similarity=0.2616 rank_score=0.3416 linked=True  Academic Advising and Personal Tutors
+6. Decision          : answer_with_referral
+7. Ollama model      : llama3.2:3b | LLM time 4.27 s | total 4.35 s
+8. Cited sources     : ['S1', 'S2']
+----------------------------------------------------------------------------------------------------
+RESPONSE SHOWN TO THE STUDENT:
+I'm here to support you, and I can see that you're feeling worried about failing your statistics module. Don't worry, it's a common experience, and there are steps you can take to recover [S1]. 
+
+First, let's understand the situation: you need to find out exactly where you stand. Read the feedback on the marked assignment carefully and identify the specific weaknesses, such as understanding of key concepts or exam technique [S1]. 
+
+Next, make a recovery plan. List the missed or weak topics, estimate the time each needs, and schedule them into your weekly plan. Prioritize work that counts towards assessments that are coming soon [S1]. 
+
+It's also essential to ask for help early. Lecturers and tutors often offer office hours where you can ask questions about content or feedback [S1]. You can also reach out to your academic advisor or personal tutor for guidance on options such as resits, extensions, or changes to your study load [S2]. Many universities also offer study skills, writing, or mathematics support and peer study groups [S1]. 
+
+Remember, a single poor result does not define your ability. Treat it as information about what to change, and seek support rather than trying to manage alone [S1]. 
+
+Lastly, confirm the deadlines and evidence requirements with your faculty or registry, as they may vary between universities [S2]. 
+
+You're not alone, and there are resources available to support you. Don't hesitate to reach out to your academic advisor or personal tutor for guidance and support.
+
+Because what you describe may need more support than general guidance, please consider: Academic advisor / personal tutor.
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+
+Sources:
+   [S1] KB05 - Academic Difficulties: Falling Behind or Failing an Assessment (similarity 0.5633)
+   [S2] KB09 - Academic Advising and Personal Tutors (similarity 0.4171)
+   [S3] KB05 - Academic Difficulties: Falling Behind or Failing an Assessment (similarity 0.3942)
+====================================================================================================
+
+====================================================================================================
+STUDENT QUERY        : I just moved away from home to start university and I feel homesick and lonely.
+Mode                 : ontology
+1. Privacy redactions: none
+2. Risk screening    : none
+3. Ontology concepts : [('Homesickness', 'AdjustmentConcern', 'keyword'), ('Loneliness', 'AdjustmentConcern', 'keyword')]
+       Homesickness --rdf:type--> AdjustmentConcern
+       Homesickness --supportedBy--> KB07
+       Homesickness --supportedBy--> KB10
+       Homesickness --recommendsResource--> StudentSocieties
+       Homesickness --recommendsResource--> PeerMentoring
+       Homesickness --relatedTo--> Loneliness
+       Loneliness --rdf:type--> AdjustmentConcern
+       Loneliness --supportedBy--> KB07
+       Loneliness --supportedBy--> KB08
+       Loneliness --supportedBy--> KB10
+       Loneliness --recommendsResource--> StudentSocieties
+       Loneliness --recommendsResource--> PeerMentoring
+4. Search query      : I just moved away from home to start university and I feel homesick and lonely. (homesickness; adjusting to university; settling in; routine; join societies; loneliness; making friends; student societies)
+5. Retrieved chunks  : (threshold 0.36)
+       #1 KB07-C01  similarity=0.7568 rank_score=0.8368 linked=True  Adjusting to University Life, Homesickness and Loneliness
+       #2 KB07-C02  similarity=0.6055 rank_score=0.6855 linked=True  Adjusting to University Life, Homesickness and Loneliness
+       #3 KB08-C01  similarity=0.3548 rank_score=0.4348 linked=True  General Student Wellbeing and Healthy Routines
+       #4 KB08-C02  similarity=0.2979 rank_score=0.3779 linked=True  General Student Wellbeing and Healthy Routines
+       #5 KB10-C01  similarity=0.2767 rank_score=0.3567 linked=True  Student Counselling Services: What They Offer and How to Access Them
+6. Decision          : answer
+7. Ollama model      : llama3.2:3b | LLM time 3.54 s | total 3.62 s
+8. Cited sources     : ['S1', 'S2']
+----------------------------------------------------------------------------------------------------
+RESPONSE SHOWN TO THE STUDENT:
+I can see that you're feeling homesick and lonely after moving away from home to start university. It's completely normal to feel this way, especially in the first weeks and months [S1]. 
+
+Here are some helpful steps you can take to cope with these feelings:
+
+* Create a regular daily routine to help you feel more grounded and secure [S1].
+* Keep in touch with family and friends at home while also investing time in your new environment [S1].
+* Personalise your living space to make it feel more like home.
+* Join student societies, clubs, sports, or volunteering activities related to your interests to meet new people [S1, S2].
+* Attend orientation events and introduce yourself to classmates to start building connections [S2].
+* Be patient and remember that friendships often take time to form [S2].
+
+Remember, it's okay to feel this way, and many other students feel the same way, even if they don't show it [S2]. If your feelings of homesickness or loneliness continue for several weeks or are accompanied by persistent low mood, consider talking to a student mentor, academic advisor, or the university counselling service for support [S2].
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+
+Sources:
+   [S1] KB07 - Adjusting to University Life, Homesickness and Loneliness (similarity 0.7568)
+   [S2] KB07 - Adjusting to University Life, Homesickness and Loneliness (similarity 0.6055)
+====================================================================================================
+
+Saved: evaluation/end_to_end_traces.json

@@ -1,0 +1,114 @@
+# Evidence: E6_standard_vs_ontology_comparison
+# Captured: 2026-12-19T07:53:10 | Google Colab
+
+  case      mode                                                       focus                             concepts                retrieved_docs  precision@5              decision                                                                                                                      referrals  time_s
+0  OT1  standard      query expansion + document filtering (procrastination)                                    -  KB04, KB04, KB06, KB03, KB05          0.6                answer                                                                                                                              -    3.63
+1  OT1  ontology      query expansion + document filtering (procrastination)  Procrastination, PoorTimeManagement  KB04, KB04, KB06, KB03, KB03          0.8                answer                                                                                                                              -    5.29
+2  OT2  standard                       referral routing via requiresReferral                                    -  KB07, KB08, KB12, KB03, KB07          0.2                answer                                                                                                                              -    4.91
+3  OT2  ontology                       referral routing via requiresReferral                    PersistentLowMood  KB12, KB08, KB12, KB07, KB08          0.4  answer_with_referral  University student counselling service; Doctor or university medical centre; 1926 National Mental Health Helpline (Sri Lanka)    6.43
+4  OT3  standard  concept detection (homesickness) + resource recommendation                                    -  KB07, KB07, KB12, KB06, KB05          0.4                answer                                                                                                                              -    4.73
+5  OT3  ontology  concept detection (homesickness) + resource recommendation                         Homesickness  KB07, KB07, KB08, KB12, KB10          0.6                answer                                                                                                                              -    4.80
+====================================================================================================
+OT1 - query expansion + document filtering (procrastination)
+Query: I keep putting things off and my deadlines are piling up.
+----------------------------------------------------------------------------------------------------
+[STANDARD RAG] search query: I keep putting things off and my deadlines are piling up.
+I'm here to help you get back on track. It sounds like you're feeling overwhelmed with your deadlines and procrastination is becoming a challenge. 
+
+Here are some practical tips to help you overcome procrastination and build motivation:
+
+1. Break down large tasks into smaller, manageable steps, as suggested in [S2]. This will help you make progress and build momentum. 
+2. Set personal mini-deadlines earlier than the official deadline and reward yourself when you meet them, as recommended in [S1].
+3. Remove distractions by silencing notifications, closing unused browser tabs, and telling others when you are studying, as suggested in [S2].
+4. Create a weekly study plan that leaves some flexible time for unexpected tasks, as advised in [S3]. This will help you avoid burnout and ensure you're making progress.
+
+Remember, progress matters more than perfection, and it's okay to ask for help if you're struggling. If you're consistently feeling overwhelmed or struggling with procrastination, consider talking to an academic advisor, a study skills adviser, or the student counselling service, as suggested in [S1].
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+----------------------------------------------------------------------------------------------------
+[ONTOLOGY RAG] search query: I keep putting things off and my deadlines are piling up. (procrastination; break tasks into steps; timed work sessions; mini deadlines; motivation; time management; calendar deadlines; urgent important matrix)
+I can see that you're feeling overwhelmed with your deadlines piling up, and you're struggling to get started on your tasks. 
+
+Here are some practical tips that might help you overcome procrastination and build motivation: 
+
+1. Break down large tasks into smaller, manageable steps, as suggested in [S2]. For example, if you have a big assignment due soon, start by finding three sources, writing an introduction outline, and drafting one section. This will help you make progress and build momentum.
+2. Set personal mini-deadlines earlier than the official deadline, and reward yourself when you meet them, as recommended in [S1]. This will help you stay on track and motivated.
+3. Remove distractions by silencing notifications, closing unused browser tabs, and telling others when you're studying, as suggested in [S2]. Create a conducive study environment that helps you focus.
+4. Use short, timed work sessions, such as 25 minutes of focused work followed by a 5-minute break, as suggested in [S2]. This technique is called the Pomodoro Technique, and it can help you stay focused and avoid burnout.
+
+Remember, progress matters more than perfection, as mentioned in [S1]. Don't be too hard on yourself if you don't complete everything on your to-do list. Take breaks, and come back to your tasks when you feel refreshed.
+
+If you're consistently struggling with procrastination and feeling overwhelmed, consider talking to an academic advisor or a study skills adviser for additional support. They can help you identify underlying issues and provide personalized guidance to help you manage your time and stay on track.
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+====================================================================================================
+OT2 - referral routing via requiresReferral
+Query: For the past few weeks I have felt low and empty most days and I've lost interest in things.
+----------------------------------------------------------------------------------------------------
+[STANDARD RAG] search query: For the past few weeks I have felt low and empty most days and I've lost interest in things.
+I'm so sorry to hear that you're feeling low and empty most days and have lost interest in things. It's completely normal to feel this way, especially during the transition to university life [S1]. However, if these feelings persist for more than a couple of weeks, it's essential to seek support from a qualified professional.
+
+Here are some steps you can take to help manage your feelings:
+
+1. **Reach out to the university counselling or wellbeing service**: They can provide you with confidential support and guidance to help you cope with your emotions [S2, S3].
+2. **Talk to an academic advisor**: They can help you contact the right service and may also help with academic arrangements while you get support [S3].
+3. **Prioritize self-care**: Make time for activities that bring you joy and relaxation, such as spending time outdoors, practicing slow breathing, or engaging in hobbies [S2].
+4. **Break tasks into smaller steps**: If you're feeling overwhelmed, try breaking down your tasks into smaller, manageable chunks, and schedule them into your daily routine [S4].
+
+Remember, it's okay to ask for help, and there are people who care about you and want to support you. Don't hesitate to reach out to the university services or a trusted friend or family member for support.
+
+Please note that while I can offer general guidance, I'm not a substitute for professional help. If you're struggling with your mental health, it's essential to seek support from a qualified professional.
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+----------------------------------------------------------------------------------------------------
+[ONTOLOGY RAG] search query: For the past few weeks I have felt low and empty most days and I've lost interest in things. (seek professional help; persistent low mood; counselling service; doctor; helpline)
+I'm so sorry to hear that you've been feeling low and empty most days, and that you've lost interest in things. It sounds like you're experiencing some emotional distress, and I want to support you in finding ways to cope.
+
+Firstly, please know that you're not alone in feeling this way, and it's okay to reach out for help. According to [S1], if you notice any of the following symptoms for two weeks or more, it's a good idea to seek professional help. Your feelings of persistent low mood and loss of interest in activities you usually enjoy are definitely worth exploring further.
+
+In the meantime, here are some general self-care strategies that might help: [S2] suggests that short relaxation activities, such as slow breathing, time outdoors, and breaking problems into smaller steps, can help manage stress and improve your mood. You might also find it helpful to establish a regular daily routine, which can help you feel more grounded and in control.
+
+Additionally, [S3] reminds us that it's normal to feel homesick and lonely when starting university, but with time and effort, these feelings usually reduce. Creating a regular daily routine, keeping in touch with family and friends, and investing time in new activities and social connections can all help.
+
+Lastly, [S4] highlights the importance of taking care of your physical and emotional wellbeing. Make sure you're getting enough sleep, eating regular, balanced meals, and staying hydrated. Regular physical activity, such as walking or stretching, can also help reduce stress and improve your mood.
+
+Remember, you don't have to face this alone. If you're feeling overwhelmed or struggling to cope, consider reaching out to a university counsellor, a doctor, or another qualified professional for support. They can help you develop a plan to manage your symptoms and improve your overall wellbeing.
+
+If you need immediate support, you can also contact the 1926 National Mental Health Helpline in Sri Lanka, which is available 24/7.
+
+Because what you describe may need more support than general guidance, please consider: University student counselling service; Doctor or university medical centre; 1926 National Mental Health Helpline (Sri Lanka) (Call or text 1926 (listed as 24/7)).
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+====================================================================================================
+OT3 - concept detection (homesickness) + resource recommendation
+Query: I miss my family a lot since moving into the hostel.
+----------------------------------------------------------------------------------------------------
+[STANDARD RAG] search query: I miss my family a lot since moving into the hostel.
+I can imagine how difficult it must be to be away from your family for the first time. It's completely normal to feel homesick and miss them a lot. [S1] suggests that feelings of loneliness are common, even when surrounded by other people, and that it's normal to feel this way, especially in the first weeks and months. 
+
+Here are a few things that might help you cope with feeling homesick: 
+
+1. Creating a regular daily routine can help you feel more grounded and secure. Try to establish a daily schedule that includes time for studying, relaxation, and socializing.
+2. Keeping in touch with your family and friends back home can help you feel more connected to them, even if you're physically far away. Make an effort to call or video chat with them regularly.
+3. Investing time in your new environment and getting involved in activities you enjoy can help you build new friendships and a sense of belonging. Joining student societies, clubs, or volunteering activities related to your interests can be a great way to meet like-minded people.
+4. Remembering that it's okay to take time to adjust to your new surroundings can help you feel more at ease. It's normal for feelings of loneliness to decrease as you settle into your new routine and make new connections.
+
+Remember, it's okay to feel homesick, and it's not a sign of weakness. With time and effort, you can build a new life and make new connections that will help you feel more at home.
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+----------------------------------------------------------------------------------------------------
+[ONTOLOGY RAG] search query: I miss my family a lot since moving into the hostel. (homesickness; adjusting to university; settling in; routine; join societies)
+I can see that you're feeling homesick and missing your family a lot since moving into the hostel. It's completely normal to feel this way, especially in the first weeks and months of university life [S1]. 
+
+Here are some helpful steps you can take to cope with your feelings:
+
+1. Create a regular daily routine: Try to establish a daily schedule that includes time for studying, relaxation, and socializing. This can help you feel more grounded and secure [S1].
+2. Keep in touch with family and friends at home: Regular phone calls, video chats, or messaging can help you stay connected to loved ones and feel more at ease [S1].
+3. Invest time in the new environment: Get involved in student societies, clubs, or volunteering activities related to your interests. This can help you meet new people and build friendships [S1].
+4. Personalise your living space: Make your hostel room feel like home by adding personal touches, such as photos, mementos, or favourite items. This can help you feel more comfortable and relaxed [S1].
+
+Remember, it's okay to feel homesick, and it's not uncommon for students to feel this way, even if they don't show it [S2]. Be patient, and try to focus on building new connections and experiences. If your feelings of homesickness or loneliness persist, don't hesitate to reach out to a student mentor, academic advisor, or the university counselling service for support.
+
+Note: This assistant provides general information only and is not a substitute for professional counselling, diagnosis or therapy. Please confirm university-specific details with your own university.
+====================================================================================================
+Saved: evaluation/standard_vs_ontology_comparison.csv and _traces.json

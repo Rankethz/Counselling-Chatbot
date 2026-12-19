@@ -1,0 +1,112 @@
+{
+  "KB01": {
+    "doc_id": "KB01",
+    "title": "Coping with Examination Stress",
+    "category": "examination_stress",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/",
+      "https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress"
+    ]
+  },
+  "KB02": {
+    "doc_id": "KB02",
+    "title": "Effective Revision and Exam Preparation Techniques",
+    "category": "study_planning",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/",
+      "https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress"
+    ]
+  },
+  "KB03": {
+    "doc_id": "KB03",
+    "title": "Time Management for University Students",
+    "category": "time_management",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://sheffield.ac.uk/academic-skills/everyday/time-management",
+      "https://help.open.ac.uk/time-management-skills"
+    ]
+  },
+  "KB04": {
+    "doc_id": "KB04",
+    "title": "Overcoming Procrastination and Building Motivation",
+    "category": "time_management",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://sheffield.ac.uk/academic-skills/everyday/time-management",
+      "https://help.open.ac.uk/time-management-skills"
+    ]
+  },
+  "KB05": {
+    "doc_id": "KB05",
+    "title": "Academic Difficulties: Falling Behind or Failing an Assessment",
+    "category": "academic_difficulties",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB06": {
+    "doc_id": "KB06",
+    "title": "Creating a Weekly Study Plan",
+    "category": "study_planning",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://sheffield.ac.uk/academic-skills/everyday/time-management",
+      "https://help.open.ac.uk/time-management-skills"
+    ]
+  },
+  "KB07": {
+    "doc_id": "KB07",
+    "title": "Adjusting to University Life, Homesickness and Loneliness",
+    "category": "university_adjustment",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB08": {
+    "doc_id": "KB08",
+    "title": "General Student Wellbeing and Healthy Routines",
+    "category": "general_wellbeing",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": [
+      "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/"
+    ]
+  },
+  "KB09": {
+    "doc_id": "KB09",
+    "title": "Academic Advising and Personal Tutors",
+    "category": "academic_advising",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB10": {
+    "doc_id": "KB10",
+    "title": "Student Counselling Services: What They Offer and How to Access Them",
+    "category": "counselling_services",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB11": {
+    "doc_id": "KB11",
+    "title": "Student Support Resources at University",
+    "category": "support_resources",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB12": {
+    "doc_id": "KB12",
+    "title": "When and How to Seek Professional Help",
+    "category": "professional_referrals",
+    "source_type": "Generic educational guidance (not official university policy)",
+    "source_urls": []
+  },
+  "KB13": {
+    "doc_id": "KB13",
+    "title": "Crisis and Emergency Support Contacts in Sri Lanka (Verified Public Listing)",
+    "category": "professional_referrals",
+    "source_type": "Verified public listing: Find A Helpline (checked 19 Dec 2026) - re-check before real use",
+    "source_urls": [
+      "https://findahelpline.com/countries/lk"
+    ]
+  }
+}

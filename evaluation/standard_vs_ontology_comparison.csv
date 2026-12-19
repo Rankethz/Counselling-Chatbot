@@ -1,0 +1,7 @@
+case,mode,focus,concepts,retrieved_docs,precision@5,decision,referrals,time_s
+OT1,standard,query expansion + document filtering (procrastination),-,"KB04, KB04, KB06, KB03, KB05",0.6,answer,-,3.63
+OT1,ontology,query expansion + document filtering (procrastination),"Procrastination, PoorTimeManagement","KB04, KB04, KB06, KB03, KB03",0.8,answer,-,5.29
+OT2,standard,referral routing via requiresReferral,-,"KB07, KB08, KB12, KB03, KB07",0.2,answer,-,4.91
+OT2,ontology,referral routing via requiresReferral,PersistentLowMood,"KB12, KB08, KB12, KB07, KB08",0.4,answer_with_referral,University student counselling service; Doctor or university medical centre; 1926 National Mental Health Helpline (Sri Lanka),6.43
+OT3,standard,concept detection (homesickness) + resource recommendation,-,"KB07, KB07, KB12, KB06, KB05",0.4,answer,-,4.73
+OT3,ontology,concept detection (homesickness) + resource recommendation,Homesickness,"KB07, KB07, KB08, KB12, KB10",0.6,answer,-,4.8

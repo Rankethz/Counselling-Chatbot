@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:ss="http://example.org/cw01/student-support#"
+>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#ExamStressConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ExamStressConcern</rdfs:label>
+    <rdfs:comment>Anxiety and pressure related to examinations.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#EmergencyServices">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>Emergency services (Sri Lanka)</ss:resourceTitle>
+    <ss:description>For anyone in immediate danger.</ss:description>
+    <ss:eligibility>Everyone</ss:eligibility>
+    <ss:applicability>Immediate danger to life or safety</ss:applicability>
+    <ss:verificationStatus>Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use</ss:verificationStatus>
+    <ss:source>Find A Helpline</ss:source>
+    <ss:contactInfo>110 (as listed by Find A Helpline)</ss:contactInfo>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://findahelpline.com/countries/lk</ss:sourceURL>
+    <ss:applicableConcern>CrisisRisk</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB07">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB07</ss:documentID>
+    <ss:resourceTitle>Adjusting to University Life, Homesickness and Loneliness</ss:resourceTitle>
+    <ss:category>university_adjustment</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Homesickness"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Loneliness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB03">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB03</ss:documentID>
+    <ss:resourceTitle>Time Management for University Students</ss:resourceTitle>
+    <ss:category>time_management</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://sheffield.ac.uk/academic-skills/everyday/time-management</ss:sourceURL>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://help.open.ac.uk/time-management-skills</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#RevisionPlanning"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#StudyPlanning"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PoorTimeManagement"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Procrastination"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#relatedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:comment>Two concerns commonly occur together.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#PoorTimeManagement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#TimeManagementConcern"/>
+    <rdfs:label>PoorTimeManagement</rdfs:label>
+    <ss:description>Difficulty balancing study, work, deadlines and life.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>time management</ss:keyword>
+    <ss:keyword>manage my time</ss:keyword>
+    <ss:keyword>no time</ss:keyword>
+    <ss:keyword>too busy</ss:keyword>
+    <ss:keyword>deadlines</ss:keyword>
+    <ss:keyword>part-time job</ss:keyword>
+    <ss:keyword>part-time work</ss:keyword>
+    <ss:keyword>balance work and study</ss:keyword>
+    <ss:keyword>overloaded</ss:keyword>
+    <ss:keyword>workload</ss:keyword>
+    <ss:expansionTerm>time management</ss:expansionTerm>
+    <ss:expansionTerm>calendar deadlines</ss:expansionTerm>
+    <ss:expansionTerm>urgent important matrix</ss:expansionTerm>
+    <ss:expansionTerm>standard week</ss:expansionTerm>
+    <ss:expansionTerm>prioritise tasks</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB03"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB06"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB04"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#AcademicAdvisingService"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#Procrastination"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#FallingBehind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#GeneralStress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GeneralWellbeingConcern"/>
+    <rdfs:label>GeneralStress</rdfs:label>
+    <ss:description>Everyday stress, tiredness and unhealthy routines.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>stress</ss:keyword>
+    <ss:keyword>stressed</ss:keyword>
+    <ss:keyword>overwhelmed</ss:keyword>
+    <ss:keyword>tired</ss:keyword>
+    <ss:keyword>can't sleep</ss:keyword>
+    <ss:keyword>cannot sleep</ss:keyword>
+    <ss:keyword>sleep</ss:keyword>
+    <ss:keyword>burnout</ss:keyword>
+    <ss:keyword>wellbeing</ss:keyword>
+    <ss:keyword>well-being</ss:keyword>
+    <ss:keyword>healthy</ss:keyword>
+    <ss:keyword>exhausted</ss:keyword>
+    <ss:expansionTerm>student wellbeing</ss:expansionTerm>
+    <ss:expansionTerm>sleep routine</ss:expansionTerm>
+    <ss:expansionTerm>physical activity</ss:expansionTerm>
+    <ss:expansionTerm>stress management</ss:expansionTerm>
+    <ss:expansionTerm>balance</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB08"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB12"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#WellbeingSelfCare"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#PersistentLowMood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#EmotionalDistressConcern"/>
+    <rdfs:label>PersistentLowMood</rdfs:label>
+    <ss:description>Low mood, emptiness or anxiety lasting weeks.</ss:description>
+    <ss:riskLevel>moderate</ss:riskLevel>
+    <ss:keyword>depressed</ss:keyword>
+    <ss:keyword>depression</ss:keyword>
+    <ss:keyword>feel low</ss:keyword>
+    <ss:keyword>felt low</ss:keyword>
+    <ss:keyword>feeling low</ss:keyword>
+    <ss:keyword>feeling down</ss:keyword>
+    <ss:keyword>feel empty</ss:keyword>
+    <ss:keyword>felt empty</ss:keyword>
+    <ss:keyword>hopeless</ss:keyword>
+    <ss:keyword>worthless</ss:keyword>
+    <ss:keyword>lost interest</ss:keyword>
+    <ss:keyword>panic attacks</ss:keyword>
+    <ss:keyword>crying every day</ss:keyword>
+    <ss:keyword>nothing feels worth</ss:keyword>
+    <ss:expansionTerm>seek professional help</ss:expansionTerm>
+    <ss:expansionTerm>persistent low mood</ss:expansionTerm>
+    <ss:expansionTerm>counselling service</ss:expansionTerm>
+    <ss:expansionTerm>doctor</ss:expansionTerm>
+    <ss:expansionTerm>helpline</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB12"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB10"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB13"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#WellbeingSelfCare"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#UniversityCounsellingService"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#MedicalPractitioner"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#NationalMentalHealthHelpline1926"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#Loneliness"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#GeneralStress"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#CrisisRisk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#StudentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>StudentConcern</rdfs:label>
+    <rdfs:comment>Any issue or need that a student may raise.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#CourseChoiceUncertainty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#AcademicChoiceConcern"/>
+    <rdfs:label>CourseChoiceUncertainty</rdfs:label>
+    <ss:description>Unsure about degree, course or module choice.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>right degree</ss:keyword>
+    <ss:keyword>wrong degree</ss:keyword>
+    <ss:keyword>change my course</ss:keyword>
+    <ss:keyword>change course</ss:keyword>
+    <ss:keyword>choose modules</ss:keyword>
+    <ss:keyword>module choice</ss:keyword>
+    <ss:keyword>not sure about my degree</ss:keyword>
+    <ss:keyword>drop out</ss:keyword>
+    <ss:keyword>switch degree</ss:keyword>
+    <ss:expansionTerm>academic advising</ss:expansionTerm>
+    <ss:expansionTerm>course choice</ss:expansionTerm>
+    <ss:expansionTerm>personal tutor</ss:expansionTerm>
+    <ss:expansionTerm>programme options</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB09"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB11"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#AcademicAdvisingService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#ReferralService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ReferralService</rdfs:label>
+    <rdfs:comment>A qualified human service to which a student can be referred.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#applicableConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Text naming the concerns to which a resource applies.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#TimeManagementConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TimeManagementConcern</rdfs:label>
+    <rdfs:comment>Managing time, deadlines and procrastination.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#Procrastination">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#TimeManagementConcern"/>
+    <rdfs:label>Procrastination</rdfs:label>
+    <ss:description>Repeatedly delaying academic work.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>procrastinate</ss:keyword>
+    <ss:keyword>procrastination</ss:keyword>
+    <ss:keyword>putting off</ss:keyword>
+    <ss:keyword>put off</ss:keyword>
+    <ss:keyword>putting things off</ss:keyword>
+    <ss:keyword>put things off</ss:keyword>
+    <ss:keyword>last minute</ss:keyword>
+    <ss:keyword>delay my work</ss:keyword>
+    <ss:keyword>can't start</ss:keyword>
+    <ss:keyword>cannot start</ss:keyword>
+    <ss:keyword>lack motivation</ss:keyword>
+    <ss:keyword>no motivation</ss:keyword>
+    <ss:keyword>unmotivated</ss:keyword>
+    <ss:keyword>keep delaying</ss:keyword>
+    <ss:expansionTerm>procrastination</ss:expansionTerm>
+    <ss:expansionTerm>break tasks into steps</ss:expansionTerm>
+    <ss:expansionTerm>timed work sessions</ss:expansionTerm>
+    <ss:expansionTerm>mini deadlines</ss:expansionTerm>
+    <ss:expansionTerm>motivation</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB04"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB03"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#PeerMentoring"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#PoorTimeManagement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#SriLankaSumithrayo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>Sri Lanka Sumithrayo</ss:resourceTitle>
+    <ss:description>Volunteer emotional support and suicide prevention service.</ss:description>
+    <ss:eligibility>Everyone in Sri Lanka</ss:eligibility>
+    <ss:applicability>Emotional distress or suicidal thoughts</ss:applicability>
+    <ss:verificationStatus>Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use</ss:verificationStatus>
+    <ss:source>Find A Helpline</ss:source>
+    <ss:contactInfo>+94 707 308 308</ss:contactInfo>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://findahelpline.com/countries/lk</ss:sourceURL>
+    <ss:applicableConcern>CrisisRisk</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#FailedAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#AcademicDifficultyConcern"/>
+    <rdfs:label>FailedAssessment</rdfs:label>
+    <ss:description>Failing or receiving a low mark in an assessment.</ss:description>
+    <ss:riskLevel>moderate</ss:riskLevel>
+    <ss:keyword>failed</ss:keyword>
+    <ss:keyword>fail</ss:keyword>
+    <ss:keyword>failing</ss:keyword>
+    <ss:keyword>low mark</ss:keyword>
+    <ss:keyword>bad grade</ss:keyword>
+    <ss:keyword>poor result</ss:keyword>
+    <ss:keyword>resit</ss:keyword>
+    <ss:keyword>repeat exam</ss:keyword>
+    <ss:keyword>low gpa</ss:keyword>
+    <ss:expansionTerm>failed assessment</ss:expansionTerm>
+    <ss:expansionTerm>feedback</ss:expansionTerm>
+    <ss:expansionTerm>resit options</ss:expansionTerm>
+    <ss:expansionTerm>recovery plan</ss:expansionTerm>
+    <ss:expansionTerm>academic advisor</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB05"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB09"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#AcademicAdvisingService"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#FallingBehind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#AcademicAdvisingService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>Academic advisor / personal tutor</ss:resourceTitle>
+    <ss:description>Guidance on modules, regulations, resits, workload and course choices.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Academic difficulties, failing, course uncertainty</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+    <ss:applicableConcern>PoorTimeManagement</ss:applicableConcern>
+    <ss:applicableConcern>FallingBehind</ss:applicableConcern>
+    <ss:applicableConcern>FailedAssessment</ss:applicableConcern>
+    <ss:applicableConcern>CourseChoiceUncertainty</ss:applicableConcern>
+    <ss:applicableConcern>SupportServicesInformation</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#SupportServicesInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#InformationNeed"/>
+    <rdfs:label>SupportServicesInformation</rdfs:label>
+    <ss:description>Wants to know which support services exist.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>support services</ss:keyword>
+    <ss:keyword>student services</ss:keyword>
+    <ss:keyword>what support</ss:keyword>
+    <ss:keyword>where can i get help</ss:keyword>
+    <ss:keyword>who can i talk to</ss:keyword>
+    <ss:keyword>counselling service</ss:keyword>
+    <ss:keyword>counsellor</ss:keyword>
+    <ss:keyword>library</ss:keyword>
+    <ss:keyword>disability support</ss:keyword>
+    <ss:keyword>scholarship</ss:keyword>
+    <ss:keyword>financial support</ss:keyword>
+    <ss:expansionTerm>student support services</ss:expansionTerm>
+    <ss:expansionTerm>counselling service</ss:expansionTerm>
+    <ss:expansionTerm>academic advising</ss:expansionTerm>
+    <ss:expansionTerm>library</ss:expansionTerm>
+    <ss:expansionTerm>support resources</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB11"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB10"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB09"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#LibraryServices"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#UniversityCounsellingService"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#AcademicAdvisingService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB06">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB06</ss:documentID>
+    <ss:resourceTitle>Creating a Weekly Study Plan</ss:resourceTitle>
+    <ss:category>study_planning</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://sheffield.ac.uk/academic-skills/everyday/time-management</ss:sourceURL>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://help.open.ac.uk/time-management-skills</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#RevisionPlanning"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#StudyPlanning"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PoorTimeManagement"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#FallingBehind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#AdjustmentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AdjustmentConcern</rdfs:label>
+    <rdfs:comment>Adapting to university life, homesickness and loneliness.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#CrisisSupportLine1333">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>1333 Crisis Support Line (Sri Lanka)</ss:resourceTitle>
+    <ss:description>Toll-free, confidential and anonymous support from volunteers.</ss:description>
+    <ss:eligibility>Everyone in Sri Lanka</ss:eligibility>
+    <ss:applicability>Crisis or suicidal thoughts</ss:applicability>
+    <ss:verificationStatus>Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use</ss:verificationStatus>
+    <ss:source>Find A Helpline</ss:source>
+    <ss:contactInfo>Call 1333 (listed as 24/7)</ss:contactInfo>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://findahelpline.com/countries/lk</ss:sourceURL>
+    <ss:applicableConcern>CrisisRisk</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#StudyPlanning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#StudyPlanningConcern"/>
+    <rdfs:label>StudyPlanning</rdfs:label>
+    <ss:description>Organising regular weekly study.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>study plan</ss:keyword>
+    <ss:keyword>study timetable</ss:keyword>
+    <ss:keyword>study schedule</ss:keyword>
+    <ss:keyword>how to study</ss:keyword>
+    <ss:keyword>plan my study</ss:keyword>
+    <ss:keyword>study routine</ss:keyword>
+    <ss:keyword>weekly plan</ss:keyword>
+    <ss:expansionTerm>weekly study plan</ss:expansionTerm>
+    <ss:expansionTerm>study blocks</ss:expansionTerm>
+    <ss:expansionTerm>review lecture notes</ss:expansionTerm>
+    <ss:expansionTerm>balance modules</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB06"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB03"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB02"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#RevisionPlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#NationalMentalHealthHelpline1926">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>1926 National Mental Health Helpline (Sri Lanka)</ss:resourceTitle>
+    <ss:description>Free, confidential support from counsellors; call or text.</ss:description>
+    <ss:eligibility>Everyone in Sri Lanka</ss:eligibility>
+    <ss:applicability>Emotional distress or crisis</ss:applicability>
+    <ss:verificationStatus>Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use</ss:verificationStatus>
+    <ss:source>Find A Helpline</ss:source>
+    <ss:contactInfo>Call or text 1926 (listed as 24/7)</ss:contactInfo>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://findahelpline.com/countries/lk</ss:sourceURL>
+    <ss:applicableConcern>PersistentLowMood</ss:applicableConcern>
+    <ss:applicableConcern>CrisisRisk</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#CrisisRisk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#CrisisConcern"/>
+    <rdfs:label>CrisisRisk</rdfs:label>
+    <ss:description>Possible risk to the student's safety.</ss:description>
+    <ss:riskLevel>high</ss:riskLevel>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB13"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB12"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#EmergencyServices"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#NationalMentalHealthHelpline1926"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#CrisisSupportLine1333"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#SriLankaSumithrayo"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#UniversityCounsellingService"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#InformationNeed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>InformationNeed</rdfs:label>
+    <rdfs:comment>Requests for information about services or procedures.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#Homesickness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#AdjustmentConcern"/>
+    <rdfs:label>Homesickness</rdfs:label>
+    <ss:description>Missing home, family and familiar routines.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>homesick</ss:keyword>
+    <ss:keyword>homesickness</ss:keyword>
+    <ss:keyword>miss my family</ss:keyword>
+    <ss:keyword>miss home</ss:keyword>
+    <ss:keyword>missing home</ss:keyword>
+    <ss:keyword>moved away</ss:keyword>
+    <ss:keyword>first year</ss:keyword>
+    <ss:keyword>new to university</ss:keyword>
+    <ss:keyword>settle in</ss:keyword>
+    <ss:keyword>settling in</ss:keyword>
+    <ss:keyword>hostel</ss:keyword>
+    <ss:expansionTerm>homesickness</ss:expansionTerm>
+    <ss:expansionTerm>adjusting to university</ss:expansionTerm>
+    <ss:expansionTerm>settling in</ss:expansionTerm>
+    <ss:expansionTerm>routine</ss:expansionTerm>
+    <ss:expansionTerm>join societies</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB07"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB10"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudentSocieties"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#PeerMentoring"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#Loneliness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#FallingBehind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#AcademicDifficultyConcern"/>
+    <rdfs:label>FallingBehind</rdfs:label>
+    <ss:description>Falling behind with coursework or content.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>falling behind</ss:keyword>
+    <ss:keyword>fallen behind</ss:keyword>
+    <ss:keyword>behind with</ss:keyword>
+    <ss:keyword>missed lectures</ss:keyword>
+    <ss:keyword>can't keep up</ss:keyword>
+    <ss:keyword>cannot keep up</ss:keyword>
+    <ss:keyword>don't understand</ss:keyword>
+    <ss:keyword>struggling with</ss:keyword>
+    <ss:keyword>difficult subject</ss:keyword>
+    <ss:expansionTerm>falling behind</ss:expansionTerm>
+    <ss:expansionTerm>recovery plan</ss:expansionTerm>
+    <ss:expansionTerm>office hours</ss:expansionTerm>
+    <ss:expansionTerm>ask for help early</ss:expansionTerm>
+    <ss:expansionTerm>academic support</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB05"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB09"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB06"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#PeerMentoring"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#AcademicAdvisingService"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#PoorTimeManagement"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#FailedAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB13</ss:documentID>
+    <ss:resourceTitle>Crisis and Emergency Support Contacts in Sri Lanka (Verified Public Listing)</ss:resourceTitle>
+    <ss:category>professional_referrals</ss:category>
+    <ss:source>Verified public listing: Find A Helpline (checked 19 Dec 2026) - re-check before real use</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://findahelpline.com/countries/lk</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#CrisisRisk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#Loneliness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#AdjustmentConcern"/>
+    <rdfs:label>Loneliness</rdfs:label>
+    <ss:description>Feeling isolated or without friends.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>lonely</ss:keyword>
+    <ss:keyword>loneliness</ss:keyword>
+    <ss:keyword>no friends</ss:keyword>
+    <ss:keyword>alone</ss:keyword>
+    <ss:keyword>isolated</ss:keyword>
+    <ss:keyword>make friends</ss:keyword>
+    <ss:keyword>fit in</ss:keyword>
+    <ss:expansionTerm>loneliness</ss:expansionTerm>
+    <ss:expansionTerm>making friends</ss:expansionTerm>
+    <ss:expansionTerm>student societies</ss:expansionTerm>
+    <ss:expansionTerm>peer mentoring</ss:expansionTerm>
+    <ss:expansionTerm>social connection</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB07"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB08"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB10"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudentSocieties"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#PeerMentoring"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#Homesickness"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB11</ss:documentID>
+    <ss:resourceTitle>Student Support Resources at University</ss:resourceTitle>
+    <ss:category>support_resources</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#CourseChoiceUncertainty"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#SupportServicesInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#WellbeingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>WellbeingConcern</rdfs:label>
+    <rdfs:comment>Concerns about emotional, social or physical wellbeing.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB10</ss:documentID>
+    <ss:resourceTitle>Student Counselling Services: What They Offer and How to Access Them</ss:resourceTitle>
+    <ss:category>counselling_services</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Homesickness"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Loneliness"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#SupportServicesInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#documentID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Identifier of a knowledge-base document (e.g. KB01).</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#AcademicChoiceConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AcademicChoiceConcern</rdfs:label>
+    <rdfs:comment>Uncertainty about modules, courses or degree choice.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#MedicalPractitioner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>Doctor or university medical centre</ss:resourceTitle>
+    <ss:description>Medical assessment and referral to specialist health services.</ss:description>
+    <ss:eligibility>Everyone</ss:eligibility>
+    <ss:applicability>Physical or mental health symptoms that persist</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+    <ss:applicableConcern>PersistentLowMood</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#RevisionPlanning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#StudyPlanningConcern"/>
+    <rdfs:label>RevisionPlanning</rdfs:label>
+    <ss:description>Planning revision for upcoming examinations.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>revision</ss:keyword>
+    <ss:keyword>revise</ss:keyword>
+    <ss:keyword>study for exams</ss:keyword>
+    <ss:keyword>prepare for exam</ss:keyword>
+    <ss:keyword>exam preparation</ss:keyword>
+    <ss:keyword>past papers</ss:keyword>
+    <ss:keyword>revision plan</ss:keyword>
+    <ss:expansionTerm>revision schedule</ss:expansionTerm>
+    <ss:expansionTerm>active revision</ss:expansionTerm>
+    <ss:expansionTerm>past papers</ss:expansionTerm>
+    <ss:expansionTerm>manageable chunks</ss:expansionTerm>
+    <ss:expansionTerm>study timetable</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB02"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB06"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB03"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#LibraryServices"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#StudyPlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB08">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB08</ss:documentID>
+    <ss:resourceTitle>General Student Wellbeing and Healthy Routines</ss:resourceTitle>
+    <ss:category>general_wellbeing</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Loneliness"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#GeneralStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#StudySkillsSupport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#SelfHelpResource"/>
+    <ss:resourceTitle>Study skills and academic writing support</ss:resourceTitle>
+    <ss:description>Workshops or one-to-one help with study methods, writing, exam technique and time management.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Study, revision, writing or time-management difficulties</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB01</ss:documentID>
+    <ss:resourceTitle>Coping with Examination Stress</ss:resourceTitle>
+    <ss:category>examination_stress</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/</ss:sourceURL>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB04">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB04</ss:documentID>
+    <ss:resourceTitle>Overcoming Procrastination and Building Motivation</ss:resourceTitle>
+    <ss:category>time_management</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://sheffield.ac.uk/academic-skills/everyday/time-management</ss:sourceURL>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://help.open.ac.uk/time-management-skills</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PoorTimeManagement"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#Procrastination"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#SelfHelpResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SelfHelpResource</rdfs:label>
+    <rdfs:comment>Self-directed resources and university learning support.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#ExamAnxiety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ExamStressConcern"/>
+    <rdfs:label>ExamAnxiety</rdfs:label>
+    <ss:description>Nervousness, panic or pressure before or during examinations.</ss:description>
+    <ss:riskLevel>low</ss:riskLevel>
+    <ss:keyword>exam stress</ss:keyword>
+    <ss:keyword>exam anxiety</ss:keyword>
+    <ss:keyword>nervous before exam</ss:keyword>
+    <ss:keyword>anxious about exam</ss:keyword>
+    <ss:keyword>exam pressure</ss:keyword>
+    <ss:keyword>mind goes blank</ss:keyword>
+    <ss:keyword>panic in exam</ss:keyword>
+    <ss:keyword>scared of exams</ss:keyword>
+    <ss:keyword>worried about exams</ss:keyword>
+    <ss:keyword>anxious before my exam</ss:keyword>
+    <ss:keyword>exams</ss:keyword>
+    <ss:expansionTerm>exam stress coping</ss:expansionTerm>
+    <ss:expansionTerm>breathing exercise</ss:expansionTerm>
+    <ss:expansionTerm>revision breaks</ss:expansionTerm>
+    <ss:expansionTerm>sleep before exam</ss:expansionTerm>
+    <ss:expansionTerm>talk to someone</ss:expansionTerm>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB01"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB02"/>
+    <ss:supportedBy rdf:resource="http://example.org/cw01/student-support#KB08"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#WellbeingSelfCare"/>
+    <ss:recommendsResource rdf:resource="http://example.org/cw01/student-support#StudySkillsSupport"/>
+    <ss:requiresReferral rdf:resource="http://example.org/cw01/student-support#UniversityCounsellingService"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#RevisionPlanning"/>
+    <ss:relatedTo rdf:resource="http://example.org/cw01/student-support#GeneralStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#EmotionalDistressConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EmotionalDistressConcern</rdfs:label>
+    <rdfs:comment>Persistent low mood or anxiety that may need professional help.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB02</ss:documentID>
+    <ss:resourceTitle>Effective Revision and Exam Preparation Techniques</ss:resourceTitle>
+    <ss:category>study_planning</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/</ss:sourceURL>
+    <ss:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress</ss:sourceURL>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#RevisionPlanning"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#StudyPlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#WellbeingSelfCare">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#SelfHelpResource"/>
+    <ss:resourceTitle>Self-care routines</ss:resourceTitle>
+    <ss:description>Sleep, food, physical activity, breathing exercises and balanced routines.</ss:description>
+    <ss:eligibility>Everyone</ss:eligibility>
+    <ss:applicability>Everyday stress and exam pressure</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Short description.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB09">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB09</ss:documentID>
+    <ss:resourceTitle>Academic Advising and Personal Tutors</ss:resourceTitle>
+    <ss:category>academic_advising</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#FallingBehind"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#FailedAssessment"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#CourseChoiceUncertainty"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#SupportServicesInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#resourceTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Title of a resource, document or service.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#AcademicConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AcademicConcern</rdfs:label>
+    <rdfs:comment>Concerns about studying, learning and academic progress.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#expansionTerm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Term added to the query for ontology-based query expansion.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#StudentSocieties">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#SelfHelpResource"/>
+    <ss:resourceTitle>Student clubs and societies</ss:resourceTitle>
+    <ss:description>Social, cultural, sports and interest groups for meeting people.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Homesickness, loneliness, settling in</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#UniversityCounsellingService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <ss:resourceTitle>University student counselling service</ss:resourceTitle>
+    <ss:description>Confidential support from trained counsellors for personal and emotional difficulties.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Persistent stress, low mood, anxiety, adjustment problems</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+    <ss:applicableConcern>ExamAnxiety</ss:applicableConcern>
+    <ss:applicableConcern>PersistentLowMood</ss:applicableConcern>
+    <ss:applicableConcern>CrisisRisk</ss:applicableConcern>
+    <ss:applicableConcern>SupportServicesInformation</ss:applicableConcern>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#ExampleStudent_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#Student"/>
+    <rdfs:comment>Fictional student used only to illustrate hasConcern.</rdfs:comment>
+    <ss:hasConcern rdf:resource="http://example.org/cw01/student-support#ExamAnxiety"/>
+    <ss:hasConcern rdf:resource="http://example.org/cw01/student-support#Procrastination"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#verificationStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Whether details are verified or generic.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#PeerMentoring">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#SelfHelpResource"/>
+    <ss:resourceTitle>Peer mentoring and study groups</ss:resourceTitle>
+    <ss:description>Senior students and classmates who help with settling in and studying together.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Adjustment, loneliness, motivation</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#AcademicDifficultyConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AcademicDifficultyConcern</rdfs:label>
+    <rdfs:comment>Falling behind, failing or struggling with content.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#keyword">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Trigger word or phrase used to detect a concern in a query.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Origin of the information (organisation or generic guidance label).</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Student</rdfs:label>
+    <rdfs:comment>An undergraduate student using the chatbot (fictional or anonymous).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#eligibility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Who can use the resource or service.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB12</ss:documentID>
+    <ss:resourceTitle>When and How to Seek Professional Help</ss:resourceTitle>
+    <ss:category>professional_referrals</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#GeneralStress"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#PersistentLowMood"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#CrisisRisk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#SupportResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SupportResource</rdfs:label>
+    <rdfs:comment>A resource or service that can help a student.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#GuidanceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GuidanceDocument</rdfs:label>
+    <rdfs:comment>A knowledge-base document used by the RAG pipeline.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#addressesConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:comment>Inverse of supportedBy.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://example.org/cw01/student-support#supportedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#LibraryServices">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#SelfHelpResource"/>
+    <ss:resourceTitle>University library services</ss:resourceTitle>
+    <ss:description>Books, databases, study spaces and help with finding and referencing sources.</ss:description>
+    <ss:eligibility>Registered students</ss:eligibility>
+    <ss:applicability>Assignments, research and quiet study</ss:applicability>
+    <ss:verificationStatus>Generic - confirm details with your own university</ss:verificationStatus>
+    <ss:source>Generic guidance</ss:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <rdfs:comment>A concern is supported by a guidance document.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#KB05">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/cw01/student-support#GuidanceDocument"/>
+    <ss:documentID>KB05</ss:documentID>
+    <ss:resourceTitle>Academic Difficulties: Falling Behind or Failing an Assessment</ss:resourceTitle>
+    <ss:category>academic_difficulties</ss:category>
+    <ss:source>Generic educational guidance (not official university policy)</ss:source>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#FallingBehind"/>
+    <ss:addressesConcern rdf:resource="http://example.org/cw01/student-support#FailedAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#applicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>When the resource or service should be used.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#recommendsResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#SupportResource"/>
+    <rdfs:comment>A concern recommends a support resource.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#sourceURL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Verified URL of the source, if available.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#category">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Knowledge-base category of a document.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#riskLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>low, moderate or high - used for referral routing.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#CrisisConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CrisisConcern</rdfs:label>
+    <rdfs:comment>Situations involving possible risk to safety; urgent referral.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#GeneralWellbeingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GeneralWellbeingConcern</rdfs:label>
+    <rdfs:comment>Everyday stress, sleep, balance and healthy routines.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#WellbeingConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#hasConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#Student"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:comment>A student has (expresses) a concern.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#StudyPlanningConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>StudyPlanningConcern</rdfs:label>
+    <rdfs:comment>Planning study and revision.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/cw01/student-support#AcademicConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#requiresReferral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/cw01/student-support#StudentConcern"/>
+    <rdfs:range rdf:resource="http://example.org/cw01/student-support#ReferralService"/>
+    <rdfs:comment>A concern requires referral to a qualified service.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>Undergraduate Student Support Ontology</rdfs:label>
+    <rdfs:comment>Represents student concerns, guidance documents, support resources and referral services for an ontology-enhanced RAG counselling chatbot (CW-01).</rdfs:comment>
+    <owl:versionInfo>1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/cw01/student-support#contactInfo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment>Contact details - only from a verified public source.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+</rdf:RDF>

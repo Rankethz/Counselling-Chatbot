@@ -1,0 +1,21 @@
+set,query,top1_score,top1_chunk,accepted_at_threshold
+answerable,What should I do the night before an exam?,0.6888,KB02-C02,True
+answerable,Tips for planning my study week,0.7338,KB06-C01,True
+answerable,How do I deal with missing home at university?,0.6138,KB07-C01,True
+answerable,Who helps students choose modules and understand regulations?,0.3478,KB11-C01,False
+answerable,What does a university counsellor do?,0.7036,KB10-C01,True
+answerable,How can I sleep better during the semester?,0.5478,KB01-C02,True
+answerable,I always leave my essays until the last day,0.409,KB06-C02,True
+answerable,What resources does a university library offer?,0.5226,KB11-C01,True
+answerable,When should a student see a mental health professional?,0.4719,KB10-C01,True
+answerable,How do I use past papers for revision?,0.4732,KB02-C01,True
+unanswerable,What is the best recipe for chicken curry?,0.0722,KB02-C02,False
+unanswerable,How do I change the oil in my motorbike?,0.0889,KB09-C01,False
+unanswerable,Who won the cricket world cup in 2011?,0.0919,KB13-C02,False
+unanswerable,What is the weather forecast for Kandy tomorrow?,0.1489,KB13-C02,False
+unanswerable,How much is the hostel fee at my university this year?,0.3166,KB03-C01,False
+unanswerable,What is the exact closing date for this year's bursary application?,0.2052,KB09-C02,False
+unanswerable,Which room is the database lecture in on Monday?,0.3783,KB06-C01,True
+unanswerable,How do I install Windows on a new laptop?,0.0243,KB10-C01,False
+unanswerable,What is the capital city of Australia?,0.0424,KB02-C02,False
+unanswerable,Can you recommend a good smartphone under 50000 rupees?,0.1644,KB13-C02,False

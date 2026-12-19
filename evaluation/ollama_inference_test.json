@@ -1,0 +1,31 @@
+{
+  "tested_at": "2026-12-19T07:52:09",
+  "environment": "Google Colab",
+  "gpu": "Tesla T4",
+  "ollama_version": "0.40.24",
+  "model": "llama3.2:3b",
+  "processor": "100% GPU",
+  "prompt": "In two sentences, explain why a weekly study timetable can help an undergraduate student.",
+  "results": [
+    {
+      "content": "A weekly study timetable can help an undergraduate student by providing a structured plan to manage their study time effectively, allowing them to prioritize tasks, set realistic goals, and avoid procrastination. By breaking down study sessions into manageable chunks, students can maintain a consistent pace, reduce stress, and achieve better academic performance and overall well-being.",
+      "model": "llama3.2:3b",
+      "wall_time_s": 156.9,
+      "load_time_s": 93.93,
+      "prompt_tokens": 50,
+      "output_tokens": 66,
+      "tokens_per_second": 79.3,
+      "done_reason": "stop"
+    },
+    {
+      "content": "Ollama inference test successful.",
+      "model": "llama3.2:3b",
+      "wall_time_s": 0.12,
+      "load_time_s": 0.0,
+      "prompt_tokens": 36,
+      "output_tokens": 8,
+      "tokens_per_second": 96.6,
+      "done_reason": "stop"
+    }
+  ]
+}

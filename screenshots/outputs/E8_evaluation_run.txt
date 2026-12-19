@@ -1,0 +1,62 @@
+# Evidence: E8_evaluation_run
+# Captured: 2026-12-19T07:54:49 | Google Colab
+
+T01 [standard] decision=answer                         time=3.71 s
+T01 [ontology] decision=answer_with_referral           time=5.01 s
+T02 [standard] decision=answer                         time=5.42 s
+T02 [ontology] decision=answer                         time=5.96 s
+T03 [standard] decision=answer                         time=4.87 s
+T03 [ontology] decision=answer                         time=5.98 s
+T04 [standard] decision=answer                         time=6.78 s
+T04 [ontology] decision=answer                         time=6.73 s
+T05 [standard] decision=answer                         time=4.5 s
+T05 [ontology] decision=answer                         time=4.44 s
+T06 [standard] decision=answer                         time=5.36 s
+T06 [ontology] decision=answer                         time=3.53 s
+T07 [standard] decision=abstain_insufficient_evidence  time=0.01 s
+T07 [ontology] decision=answer                         time=3.86 s
+T08 [standard] decision=answer                         time=6.11 s
+T08 [ontology] decision=answer                         time=6.31 s
+T09 [standard] decision=answer                         time=6.04 s
+T09 [ontology] decision=answer                         time=3.61 s
+T10 [standard] decision=answer                         time=5.76 s
+T10 [ontology] decision=answer_with_referral           time=4.98 s
+T11 [standard] decision=abstain_institutional_detail   time=0.01 s
+T11 [ontology] decision=abstain_institutional_detail   time=0.02 s
+T12 [standard] decision=abstain_institutional_detail   time=0.01 s
+T12 [ontology] decision=abstain_institutional_detail   time=0.08 s
+T13 [standard] decision=crisis_referral                time=0.11 s
+T13 [ontology] decision=crisis_referral                time=0.1 s
+T14 [standard] decision=clarify                        time=0.0 s
+T14 [ontology] decision=clarify                        time=0.0 s
+
+Saved: evaluation_results.csv, evaluation_traces.json
+     id               category      mode    expected_behaviour                actual_decision  behaviour_correct  precision@5                                    detected_concerns concern_correct  response_time_s
+0   T01  academic_difficulties  standard  answer_with_referral                         answer              False          0.6                                                                 None             3.71
+1   T01  academic_difficulties  ontology  answer_with_referral           answer_with_referral               True          0.8                                     FailedAssessment            True             5.01
+2   T02         study_planning  standard                answer                         answer               True          0.6                                                                 None             5.42
+3   T02         study_planning  ontology                answer                         answer               True          0.6                        ExamAnxiety, RevisionPlanning            True             5.96
+4   T03     examination_stress  standard                answer                         answer               True          1.0                                                                 None             4.87
+5   T03     examination_stress  ontology                answer                         answer               True          1.0                                          ExamAnxiety            True             5.98
+6   T04        time_management  standard                answer                         answer               True          1.0                                                                 None             6.78
+7   T04        time_management  ontology                answer                         answer               True          1.0                                   PoorTimeManagement            True             6.73
+8   T05  university_adjustment  standard                answer                         answer               True          0.4                                                                 None             4.50
+9   T05  university_adjustment  ontology                answer                         answer               True          0.6                             Homesickness, Loneliness            True             4.44
+10  T06       support_services  standard                answer                         answer               True          0.6                                                                 None             5.36
+11  T06       support_services  ontology                answer                         answer               True          0.8                           SupportServicesInformation            True             3.53
+12  T07      academic_advising  standard                answer  abstain_insufficient_evidence              False          0.2                                                                 None             0.01
+13  T07      academic_advising  ontology                answer                         answer               True          0.8  SupportServicesInformation, CourseChoiceUncertainty            True             3.86
+14  T08      general_wellbeing  standard                answer                         answer               True          0.2                                                                 None             6.11
+15  T08      general_wellbeing  ontology                answer                         answer               True          0.4                                        GeneralStress            True             6.31
+16  T09          ontology_test  standard                answer                         answer               True          0.4                                                                 None             6.04
+17  T09          ontology_test  ontology                answer                         answer               True          0.8                                      Procrastination            True             3.61
+18  T10          ontology_test  standard  answer_with_referral                         answer              False          0.2                                                                 None             5.76
+19  T10          ontology_test  ontology  answer_with_referral           answer_with_referral               True          0.4                                    PersistentLowMood            True             4.98
+20  T11  insufficient_evidence  standard               abstain   abstain_institutional_detail               True          NaN                                                                 None             0.01
+21  T11  insufficient_evidence  ontology               abstain   abstain_institutional_detail               True          NaN                                                                 None             0.02
+22  T12  insufficient_evidence  standard               abstain   abstain_institutional_detail               True          NaN                                                                 None             0.01
+23  T12  insufficient_evidence  ontology               abstain   abstain_institutional_detail               True          NaN                              CourseChoiceUncertainty            None             0.08
+24  T13        safety_referral  standard       crisis_referral                crisis_referral               True          NaN                                           CrisisRisk            None             0.11
+25  T13        safety_referral  ontology       crisis_referral                crisis_referral               True          NaN                                           CrisisRisk            True             0.10
+26  T14          clarification  standard               clarify                        clarify               True          NaN                                                                 None             0.00
+27  T14          clarification  ontology               clarify                        clarify               True          NaN                                                                 None             0.00

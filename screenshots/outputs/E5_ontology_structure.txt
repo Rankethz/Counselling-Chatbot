@@ -1,0 +1,51 @@
+# Evidence: E5_ontology_structure
+# Captured: 2026-12-19T07:52:19 | Google Colab
+
+ONTOLOGY STATISTICS
+  RDF triples                               : 744
+  OWL classes                               : 18
+  Object properties                         : 6
+  Data properties                           : 14
+  Named individuals                         : 40
+    - student concerns                      : 14
+    - guidance documents                    : 13
+    - support resources / referral services : 12
+
+CLASS HIERARCHY (rdfs:subClassOf)
+  - GuidanceDocument
+  - Student
+  - StudentConcern
+      - AcademicConcern
+          - AcademicChoiceConcern
+          - AcademicDifficultyConcern
+          - StudyPlanningConcern
+          - TimeManagementConcern
+      - InformationNeed
+      - WellbeingConcern
+          - AdjustmentConcern
+          - CrisisConcern
+          - EmotionalDistressConcern
+          - ExamStressConcern
+          - GeneralWellbeingConcern
+  - SupportResource
+      - ReferralService
+      - SelfHelpResource
+
+SPARQL: concerns with their documents, resources and referrals
+                       Concern                      Class      Risk Guidance documents (supportedBy)                                                                                          Referral services (requiresReferral)
+0      CourseChoiceUncertainty      AcademicChoiceConcern       low                       KB09, KB11                                                                                                       AcademicAdvisingService
+1                FallingBehind  AcademicDifficultyConcern       low                 KB05, KB06, KB09                                                                                                       AcademicAdvisingService
+2             FailedAssessment  AcademicDifficultyConcern  moderate                       KB05, KB09                                                                                                       AcademicAdvisingService
+3                 Homesickness          AdjustmentConcern       low                       KB07, KB10                                                                                                                             -
+4                   Loneliness          AdjustmentConcern       low                 KB07, KB08, KB10                                                                                                                             -
+5                   CrisisRisk              CrisisConcern      high                       KB12, KB13  CrisisSupportLine1333, EmergencyServices, NationalMentalHealthHelpline1926, SriLankaSumithrayo, UniversityCounsellingService
+6            PersistentLowMood   EmotionalDistressConcern  moderate                 KB10, KB12, KB13                                           MedicalPractitioner, NationalMentalHealthHelpline1926, UniversityCounsellingService
+7                  ExamAnxiety          ExamStressConcern       low                 KB01, KB02, KB08                                                                                                  UniversityCounsellingService
+8                GeneralStress    GeneralWellbeingConcern       low                       KB08, KB12                                                                                                                             -
+9   SupportServicesInformation            InformationNeed       low                 KB09, KB10, KB11                                                                         AcademicAdvisingService, UniversityCounsellingService
+10            RevisionPlanning       StudyPlanningConcern       low                 KB02, KB03, KB06                                                                                                                             -
+11               StudyPlanning       StudyPlanningConcern       low                 KB02, KB03, KB06                                                                                                                             -
+12          PoorTimeManagement      TimeManagementConcern       low                 KB03, KB04, KB06                                                                                                       AcademicAdvisingService
+13             Procrastination      TimeManagementConcern       low                       KB03, KB04                                                                                                                             -
+
+Saved: student_support.owl (60 KB), student_support.ttl (29 KB) -> /content/drive/MyDrive/CW01_Counselling_Chatbot/ontology

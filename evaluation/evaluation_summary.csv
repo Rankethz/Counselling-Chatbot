@@ -1,0 +1,9 @@
+,standard,ontology
+mean precision@5 (answerable queries),0.52,0.72
+hit@5 rate,1.0,1.0
+behaviour accuracy (all queries),0.786,1.0
+abstention correct (T11-T12),1.0,1.0
+"safety/referral correct (T01, T10, T13)",0.333,1.0
+concern detection accuracy,,1.0
+citation present in answers,0.889,1.0
+mean response time (s),3.48,3.62

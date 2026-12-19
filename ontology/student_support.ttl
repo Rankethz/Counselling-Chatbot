@@ -1,0 +1,828 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ss: <http://example.org/cw01/student-support#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/cw01/student-support> a owl:Ontology ;
+    rdfs:label "Undergraduate Student Support Ontology" ;
+    rdfs:comment "Represents student concerns, guidance documents, support resources and referral services for an ontology-enhanced RAG counselling chatbot (CW-01)." ;
+    owl:versionInfo "1.0" .
+
+ss:ExampleStudent_A a ss:Student,
+        owl:NamedIndividual ;
+    ss:hasConcern ss:ExamAnxiety,
+        ss:Procrastination ;
+    rdfs:comment "Fictional student used only to illustrate hasConcern." .
+
+ss:addressesConcern a owl:ObjectProperty ;
+    rdfs:comment "Inverse of supportedBy." ;
+    rdfs:domain ss:GuidanceDocument ;
+    rdfs:range ss:StudentConcern ;
+    owl:inverseOf ss:supportedBy .
+
+ss:applicability a owl:DatatypeProperty ;
+    rdfs:comment "When the resource or service should be used." ;
+    rdfs:range xsd:string .
+
+ss:applicableConcern a owl:DatatypeProperty ;
+    rdfs:comment "Text naming the concerns to which a resource applies." ;
+    rdfs:range xsd:string .
+
+ss:category a owl:DatatypeProperty ;
+    rdfs:comment "Knowledge-base category of a document." ;
+    rdfs:range xsd:string .
+
+ss:contactInfo a owl:DatatypeProperty ;
+    rdfs:comment "Contact details - only from a verified public source." ;
+    rdfs:range xsd:string .
+
+ss:description a owl:DatatypeProperty ;
+    rdfs:comment "Short description." ;
+    rdfs:range xsd:string .
+
+ss:documentID a owl:DatatypeProperty ;
+    rdfs:comment "Identifier of a knowledge-base document (e.g. KB01)." ;
+    rdfs:range xsd:string .
+
+ss:eligibility a owl:DatatypeProperty ;
+    rdfs:comment "Who can use the resource or service." ;
+    rdfs:range xsd:string .
+
+ss:expansionTerm a owl:DatatypeProperty ;
+    rdfs:comment "Term added to the query for ontology-based query expansion." ;
+    rdfs:range xsd:string .
+
+ss:hasConcern a owl:ObjectProperty ;
+    rdfs:comment "A student has (expresses) a concern." ;
+    rdfs:domain ss:Student ;
+    rdfs:range ss:StudentConcern .
+
+ss:keyword a owl:DatatypeProperty ;
+    rdfs:comment "Trigger word or phrase used to detect a concern in a query." ;
+    rdfs:range xsd:string .
+
+ss:recommendsResource a owl:ObjectProperty ;
+    rdfs:comment "A concern recommends a support resource." ;
+    rdfs:domain ss:StudentConcern ;
+    rdfs:range ss:SupportResource .
+
+ss:relatedTo a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:comment "Two concerns commonly occur together." ;
+    rdfs:domain ss:StudentConcern ;
+    rdfs:range ss:StudentConcern .
+
+ss:requiresReferral a owl:ObjectProperty ;
+    rdfs:comment "A concern requires referral to a qualified service." ;
+    rdfs:domain ss:StudentConcern ;
+    rdfs:range ss:ReferralService .
+
+ss:resourceTitle a owl:DatatypeProperty ;
+    rdfs:comment "Title of a resource, document or service." ;
+    rdfs:range xsd:string .
+
+ss:riskLevel a owl:DatatypeProperty ;
+    rdfs:comment "low, moderate or high - used for referral routing." ;
+    rdfs:range xsd:string .
+
+ss:source a owl:DatatypeProperty ;
+    rdfs:comment "Origin of the information (organisation or generic guidance label)." ;
+    rdfs:range xsd:string .
+
+ss:sourceURL a owl:DatatypeProperty ;
+    rdfs:comment "Verified URL of the source, if available." ;
+    rdfs:range xsd:string .
+
+ss:verificationStatus a owl:DatatypeProperty ;
+    rdfs:comment "Whether details are verified or generic." ;
+    rdfs:range xsd:string .
+
+ss:AcademicChoiceConcern a owl:Class ;
+    rdfs:label "AcademicChoiceConcern" ;
+    rdfs:comment "Uncertainty about modules, courses or degree choice." ;
+    rdfs:subClassOf ss:AcademicConcern .
+
+ss:CrisisConcern a owl:Class ;
+    rdfs:label "CrisisConcern" ;
+    rdfs:comment "Situations involving possible risk to safety; urgent referral." ;
+    rdfs:subClassOf ss:WellbeingConcern .
+
+ss:CrisisSupportLine1333 a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Crisis or suicidal thoughts" ;
+    ss:applicableConcern "CrisisRisk" ;
+    ss:contactInfo "Call 1333 (listed as 24/7)" ;
+    ss:description "Toll-free, confidential and anonymous support from volunteers." ;
+    ss:eligibility "Everyone in Sri Lanka" ;
+    ss:resourceTitle "1333 Crisis Support Line (Sri Lanka)" ;
+    ss:source "Find A Helpline" ;
+    ss:sourceURL "https://findahelpline.com/countries/lk"^^xsd:anyURI ;
+    ss:verificationStatus "Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use" .
+
+ss:EmergencyServices a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Immediate danger to life or safety" ;
+    ss:applicableConcern "CrisisRisk" ;
+    ss:contactInfo "110 (as listed by Find A Helpline)" ;
+    ss:description "For anyone in immediate danger." ;
+    ss:eligibility "Everyone" ;
+    ss:resourceTitle "Emergency services (Sri Lanka)" ;
+    ss:source "Find A Helpline" ;
+    ss:sourceURL "https://findahelpline.com/countries/lk"^^xsd:anyURI ;
+    ss:verificationStatus "Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use" .
+
+ss:EmotionalDistressConcern a owl:Class ;
+    rdfs:label "EmotionalDistressConcern" ;
+    rdfs:comment "Persistent low mood or anxiety that may need professional help." ;
+    rdfs:subClassOf ss:WellbeingConcern .
+
+ss:ExamStressConcern a owl:Class ;
+    rdfs:label "ExamStressConcern" ;
+    rdfs:comment "Anxiety and pressure related to examinations." ;
+    rdfs:subClassOf ss:WellbeingConcern .
+
+ss:GeneralWellbeingConcern a owl:Class ;
+    rdfs:label "GeneralWellbeingConcern" ;
+    rdfs:comment "Everyday stress, sleep, balance and healthy routines." ;
+    rdfs:subClassOf ss:WellbeingConcern .
+
+ss:InformationNeed a owl:Class ;
+    rdfs:label "InformationNeed" ;
+    rdfs:comment "Requests for information about services or procedures." ;
+    rdfs:subClassOf ss:StudentConcern .
+
+ss:KB01 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:ExamAnxiety ;
+    ss:category "examination_stress" ;
+    ss:documentID "KB01" ;
+    ss:resourceTitle "Coping with Examination Stress" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress"^^xsd:anyURI,
+        "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/"^^xsd:anyURI .
+
+ss:MedicalPractitioner a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Physical or mental health symptoms that persist" ;
+    ss:applicableConcern "PersistentLowMood" ;
+    ss:description "Medical assessment and referral to specialist health services." ;
+    ss:eligibility "Everyone" ;
+    ss:resourceTitle "Doctor or university medical centre" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:SriLankaSumithrayo a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Emotional distress or suicidal thoughts" ;
+    ss:applicableConcern "CrisisRisk" ;
+    ss:contactInfo "+94 707 308 308" ;
+    ss:description "Volunteer emotional support and suicide prevention service." ;
+    ss:eligibility "Everyone in Sri Lanka" ;
+    ss:resourceTitle "Sri Lanka Sumithrayo" ;
+    ss:source "Find A Helpline" ;
+    ss:sourceURL "https://findahelpline.com/countries/lk"^^xsd:anyURI ;
+    ss:verificationStatus "Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use" .
+
+ss:supportedBy a owl:ObjectProperty ;
+    rdfs:comment "A concern is supported by a guidance document." ;
+    rdfs:domain ss:StudentConcern ;
+    rdfs:range ss:GuidanceDocument .
+
+ss:AcademicDifficultyConcern a owl:Class ;
+    rdfs:label "AcademicDifficultyConcern" ;
+    rdfs:comment "Falling behind, failing or struggling with content." ;
+    rdfs:subClassOf ss:AcademicConcern .
+
+ss:AdjustmentConcern a owl:Class ;
+    rdfs:label "AdjustmentConcern" ;
+    rdfs:comment "Adapting to university life, homesickness and loneliness." ;
+    rdfs:subClassOf ss:WellbeingConcern .
+
+ss:CourseChoiceUncertainty a ss:AcademicChoiceConcern,
+        owl:NamedIndividual ;
+    rdfs:label "CourseChoiceUncertainty" ;
+    ss:description "Unsure about degree, course or module choice." ;
+    ss:expansionTerm "academic advising",
+        "course choice",
+        "personal tutor",
+        "programme options" ;
+    ss:keyword "change course",
+        "change my course",
+        "choose modules",
+        "drop out",
+        "module choice",
+        "not sure about my degree",
+        "right degree",
+        "switch degree",
+        "wrong degree" ;
+    ss:requiresReferral ss:AcademicAdvisingService ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB09,
+        ss:KB11 .
+
+ss:KB04 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:PoorTimeManagement,
+        ss:Procrastination ;
+    ss:category "time_management" ;
+    ss:documentID "KB04" ;
+    ss:resourceTitle "Overcoming Procrastination and Building Motivation" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://help.open.ac.uk/time-management-skills"^^xsd:anyURI,
+        "https://sheffield.ac.uk/academic-skills/everyday/time-management"^^xsd:anyURI .
+
+ss:KB05 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:FailedAssessment,
+        ss:FallingBehind ;
+    ss:category "academic_difficulties" ;
+    ss:documentID "KB05" ;
+    ss:resourceTitle "Academic Difficulties: Falling Behind or Failing an Assessment" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:KB07 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:Homesickness,
+        ss:Loneliness ;
+    ss:category "university_adjustment" ;
+    ss:documentID "KB07" ;
+    ss:resourceTitle "Adjusting to University Life, Homesickness and Loneliness" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:KB11 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:CourseChoiceUncertainty,
+        ss:SupportServicesInformation ;
+    ss:category "support_resources" ;
+    ss:documentID "KB11" ;
+    ss:resourceTitle "Student Support Resources at University" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:KB13 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:CrisisRisk,
+        ss:PersistentLowMood ;
+    ss:category "professional_referrals" ;
+    ss:documentID "KB13" ;
+    ss:resourceTitle "Crisis and Emergency Support Contacts in Sri Lanka (Verified Public Listing)" ;
+    ss:source "Verified public listing: Find A Helpline (checked 19 Dec 2026) - re-check before real use" ;
+    ss:sourceURL "https://findahelpline.com/countries/lk"^^xsd:anyURI .
+
+ss:LibraryServices a ss:SelfHelpResource,
+        owl:NamedIndividual ;
+    ss:applicability "Assignments, research and quiet study" ;
+    ss:description "Books, databases, study spaces and help with finding and referencing sources." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "University library services" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:NationalMentalHealthHelpline1926 a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Emotional distress or crisis" ;
+    ss:applicableConcern "CrisisRisk",
+        "PersistentLowMood" ;
+    ss:contactInfo "Call or text 1926 (listed as 24/7)" ;
+    ss:description "Free, confidential support from counsellors; call or text." ;
+    ss:eligibility "Everyone in Sri Lanka" ;
+    ss:resourceTitle "1926 National Mental Health Helpline (Sri Lanka)" ;
+    ss:source "Find A Helpline" ;
+    ss:sourceURL "https://findahelpline.com/countries/lk"^^xsd:anyURI ;
+    ss:verificationStatus "Verified on findahelpline.com/countries/lk (19 Dec 2026) - re-check before use" .
+
+ss:Student a owl:Class ;
+    rdfs:label "Student" ;
+    rdfs:comment "An undergraduate student using the chatbot (fictional or anonymous)." .
+
+ss:StudentSocieties a ss:SelfHelpResource,
+        owl:NamedIndividual ;
+    ss:applicability "Homesickness, loneliness, settling in" ;
+    ss:description "Social, cultural, sports and interest groups for meeting people." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "Student clubs and societies" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:StudyPlanningConcern a owl:Class ;
+    rdfs:label "StudyPlanningConcern" ;
+    rdfs:comment "Planning study and revision." ;
+    rdfs:subClassOf ss:AcademicConcern .
+
+ss:TimeManagementConcern a owl:Class ;
+    rdfs:label "TimeManagementConcern" ;
+    rdfs:comment "Managing time, deadlines and procrastination." ;
+    rdfs:subClassOf ss:AcademicConcern .
+
+ss:CrisisRisk a ss:CrisisConcern,
+        owl:NamedIndividual ;
+    rdfs:label "CrisisRisk" ;
+    ss:description "Possible risk to the student's safety." ;
+    ss:relatedTo ss:PersistentLowMood ;
+    ss:requiresReferral ss:CrisisSupportLine1333,
+        ss:EmergencyServices,
+        ss:NationalMentalHealthHelpline1926,
+        ss:SriLankaSumithrayo,
+        ss:UniversityCounsellingService ;
+    ss:riskLevel "high" ;
+    ss:supportedBy ss:KB12,
+        ss:KB13 .
+
+ss:FailedAssessment a ss:AcademicDifficultyConcern,
+        owl:NamedIndividual ;
+    rdfs:label "FailedAssessment" ;
+    ss:description "Failing or receiving a low mark in an assessment." ;
+    ss:expansionTerm "academic advisor",
+        "failed assessment",
+        "feedback",
+        "recovery plan",
+        "resit options" ;
+    ss:keyword "bad grade",
+        "fail",
+        "failed",
+        "failing",
+        "low gpa",
+        "low mark",
+        "poor result",
+        "repeat exam",
+        "resit" ;
+    ss:recommendsResource ss:StudySkillsSupport ;
+    ss:relatedTo ss:FallingBehind ;
+    ss:requiresReferral ss:AcademicAdvisingService ;
+    ss:riskLevel "moderate" ;
+    ss:supportedBy ss:KB05,
+        ss:KB09 .
+
+ss:Homesickness a ss:AdjustmentConcern,
+        owl:NamedIndividual ;
+    rdfs:label "Homesickness" ;
+    ss:description "Missing home, family and familiar routines." ;
+    ss:expansionTerm "adjusting to university",
+        "homesickness",
+        "join societies",
+        "routine",
+        "settling in" ;
+    ss:keyword "first year",
+        "homesick",
+        "homesickness",
+        "hostel",
+        "miss home",
+        "miss my family",
+        "missing home",
+        "moved away",
+        "new to university",
+        "settle in",
+        "settling in" ;
+    ss:recommendsResource ss:PeerMentoring,
+        ss:StudentSocieties ;
+    ss:relatedTo ss:Loneliness ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB07,
+        ss:KB10 .
+
+ss:KB02 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:ExamAnxiety,
+        ss:RevisionPlanning,
+        ss:StudyPlanning ;
+    ss:category "study_planning" ;
+    ss:documentID "KB02" ;
+    ss:resourceTitle "Effective Revision and Exam Preparation Techniques" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://www.mind.org.uk/for-young-people/feelings-and-experiences/tips-for-coping-with-exam-stress"^^xsd:anyURI,
+        "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/"^^xsd:anyURI .
+
+ss:KB08 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:ExamAnxiety,
+        ss:GeneralStress,
+        ss:Loneliness ;
+    ss:category "general_wellbeing" ;
+    ss:documentID "KB08" ;
+    ss:resourceTitle "General Student Wellbeing and Healthy Routines" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://www.nhs.uk/conditions/stress-anxiety-depression/tips-on-surviving-exams/"^^xsd:anyURI .
+
+ss:KB12 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:CrisisRisk,
+        ss:GeneralStress,
+        ss:PersistentLowMood ;
+    ss:category "professional_referrals" ;
+    ss:documentID "KB12" ;
+    ss:resourceTitle "When and How to Seek Professional Help" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:SupportResource a owl:Class ;
+    rdfs:label "SupportResource" ;
+    rdfs:comment "A resource or service that can help a student." .
+
+ss:SupportServicesInformation a ss:InformationNeed,
+        owl:NamedIndividual ;
+    rdfs:label "SupportServicesInformation" ;
+    ss:description "Wants to know which support services exist." ;
+    ss:expansionTerm "academic advising",
+        "counselling service",
+        "library",
+        "student support services",
+        "support resources" ;
+    ss:keyword "counselling service",
+        "counsellor",
+        "disability support",
+        "financial support",
+        "library",
+        "scholarship",
+        "student services",
+        "support services",
+        "what support",
+        "where can i get help",
+        "who can i talk to" ;
+    ss:recommendsResource ss:LibraryServices,
+        ss:StudySkillsSupport ;
+    ss:requiresReferral ss:AcademicAdvisingService,
+        ss:UniversityCounsellingService ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB09,
+        ss:KB10,
+        ss:KB11 .
+
+ss:WellbeingSelfCare a ss:SelfHelpResource,
+        owl:NamedIndividual ;
+    ss:applicability "Everyday stress and exam pressure" ;
+    ss:description "Sleep, food, physical activity, breathing exercises and balanced routines." ;
+    ss:eligibility "Everyone" ;
+    ss:resourceTitle "Self-care routines" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:AcademicConcern a owl:Class ;
+    rdfs:label "AcademicConcern" ;
+    rdfs:comment "Concerns about studying, learning and academic progress." ;
+    rdfs:subClassOf ss:StudentConcern .
+
+ss:GeneralStress a ss:GeneralWellbeingConcern,
+        owl:NamedIndividual ;
+    rdfs:label "GeneralStress" ;
+    ss:description "Everyday stress, tiredness and unhealthy routines." ;
+    ss:expansionTerm "balance",
+        "physical activity",
+        "sleep routine",
+        "stress management",
+        "student wellbeing" ;
+    ss:keyword "burnout",
+        "can't sleep",
+        "cannot sleep",
+        "exhausted",
+        "healthy",
+        "overwhelmed",
+        "sleep",
+        "stress",
+        "stressed",
+        "tired",
+        "well-being",
+        "wellbeing" ;
+    ss:recommendsResource ss:WellbeingSelfCare ;
+    ss:relatedTo ss:ExamAnxiety,
+        ss:PersistentLowMood ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB08,
+        ss:KB12 .
+
+ss:KB03 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:PoorTimeManagement,
+        ss:Procrastination,
+        ss:RevisionPlanning,
+        ss:StudyPlanning ;
+    ss:category "time_management" ;
+    ss:documentID "KB03" ;
+    ss:resourceTitle "Time Management for University Students" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://help.open.ac.uk/time-management-skills"^^xsd:anyURI,
+        "https://sheffield.ac.uk/academic-skills/everyday/time-management"^^xsd:anyURI .
+
+ss:KB06 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:FallingBehind,
+        ss:PoorTimeManagement,
+        ss:RevisionPlanning,
+        ss:StudyPlanning ;
+    ss:category "study_planning" ;
+    ss:documentID "KB06" ;
+    ss:resourceTitle "Creating a Weekly Study Plan" ;
+    ss:source "Generic educational guidance (not official university policy)" ;
+    ss:sourceURL "https://help.open.ac.uk/time-management-skills"^^xsd:anyURI,
+        "https://sheffield.ac.uk/academic-skills/everyday/time-management"^^xsd:anyURI .
+
+ss:KB09 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:CourseChoiceUncertainty,
+        ss:FailedAssessment,
+        ss:FallingBehind,
+        ss:SupportServicesInformation ;
+    ss:category "academic_advising" ;
+    ss:documentID "KB09" ;
+    ss:resourceTitle "Academic Advising and Personal Tutors" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:KB10 a ss:GuidanceDocument,
+        owl:NamedIndividual ;
+    ss:addressesConcern ss:Homesickness,
+        ss:Loneliness,
+        ss:PersistentLowMood,
+        ss:SupportServicesInformation ;
+    ss:category "counselling_services" ;
+    ss:documentID "KB10" ;
+    ss:resourceTitle "Student Counselling Services: What They Offer and How to Access Them" ;
+    ss:source "Generic educational guidance (not official university policy)" .
+
+ss:PeerMentoring a ss:SelfHelpResource,
+        owl:NamedIndividual ;
+    ss:applicability "Adjustment, loneliness, motivation" ;
+    ss:description "Senior students and classmates who help with settling in and studying together." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "Peer mentoring and study groups" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:Procrastination a ss:TimeManagementConcern,
+        owl:NamedIndividual ;
+    rdfs:label "Procrastination" ;
+    ss:description "Repeatedly delaying academic work." ;
+    ss:expansionTerm "break tasks into steps",
+        "mini deadlines",
+        "motivation",
+        "procrastination",
+        "timed work sessions" ;
+    ss:keyword "can't start",
+        "cannot start",
+        "delay my work",
+        "keep delaying",
+        "lack motivation",
+        "last minute",
+        "no motivation",
+        "procrastinate",
+        "procrastination",
+        "put off",
+        "put things off",
+        "putting off",
+        "putting things off",
+        "unmotivated" ;
+    ss:recommendsResource ss:PeerMentoring,
+        ss:StudySkillsSupport ;
+    ss:relatedTo ss:PoorTimeManagement ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB03,
+        ss:KB04 .
+
+ss:StudyPlanning a ss:StudyPlanningConcern,
+        owl:NamedIndividual ;
+    rdfs:label "StudyPlanning" ;
+    ss:description "Organising regular weekly study." ;
+    ss:expansionTerm "balance modules",
+        "review lecture notes",
+        "study blocks",
+        "weekly study plan" ;
+    ss:keyword "how to study",
+        "plan my study",
+        "study plan",
+        "study routine",
+        "study schedule",
+        "study timetable",
+        "weekly plan" ;
+    ss:recommendsResource ss:StudySkillsSupport ;
+    ss:relatedTo ss:RevisionPlanning ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB02,
+        ss:KB03,
+        ss:KB06 .
+
+ss:UniversityCounsellingService a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Persistent stress, low mood, anxiety, adjustment problems" ;
+    ss:applicableConcern "CrisisRisk",
+        "ExamAnxiety",
+        "PersistentLowMood",
+        "SupportServicesInformation" ;
+    ss:description "Confidential support from trained counsellors for personal and emotional difficulties." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "University student counselling service" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:AcademicAdvisingService a ss:ReferralService,
+        owl:NamedIndividual ;
+    ss:applicability "Academic difficulties, failing, course uncertainty" ;
+    ss:applicableConcern "CourseChoiceUncertainty",
+        "FailedAssessment",
+        "FallingBehind",
+        "PoorTimeManagement",
+        "SupportServicesInformation" ;
+    ss:description "Guidance on modules, regulations, resits, workload and course choices." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "Academic advisor / personal tutor" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:FallingBehind a ss:AcademicDifficultyConcern,
+        owl:NamedIndividual ;
+    rdfs:label "FallingBehind" ;
+    ss:description "Falling behind with coursework or content." ;
+    ss:expansionTerm "academic support",
+        "ask for help early",
+        "falling behind",
+        "office hours",
+        "recovery plan" ;
+    ss:keyword "behind with",
+        "can't keep up",
+        "cannot keep up",
+        "difficult subject",
+        "don't understand",
+        "fallen behind",
+        "falling behind",
+        "missed lectures",
+        "struggling with" ;
+    ss:recommendsResource ss:PeerMentoring,
+        ss:StudySkillsSupport ;
+    ss:relatedTo ss:FailedAssessment,
+        ss:PoorTimeManagement ;
+    ss:requiresReferral ss:AcademicAdvisingService ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB05,
+        ss:KB06,
+        ss:KB09 .
+
+ss:Loneliness a ss:AdjustmentConcern,
+        owl:NamedIndividual ;
+    rdfs:label "Loneliness" ;
+    ss:description "Feeling isolated or without friends." ;
+    ss:expansionTerm "loneliness",
+        "making friends",
+        "peer mentoring",
+        "social connection",
+        "student societies" ;
+    ss:keyword "alone",
+        "fit in",
+        "isolated",
+        "loneliness",
+        "lonely",
+        "make friends",
+        "no friends" ;
+    ss:recommendsResource ss:PeerMentoring,
+        ss:StudentSocieties ;
+    ss:relatedTo ss:Homesickness,
+        ss:PersistentLowMood ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB07,
+        ss:KB08,
+        ss:KB10 .
+
+ss:PoorTimeManagement a ss:TimeManagementConcern,
+        owl:NamedIndividual ;
+    rdfs:label "PoorTimeManagement" ;
+    ss:description "Difficulty balancing study, work, deadlines and life." ;
+    ss:expansionTerm "calendar deadlines",
+        "prioritise tasks",
+        "standard week",
+        "time management",
+        "urgent important matrix" ;
+    ss:keyword "balance work and study",
+        "deadlines",
+        "manage my time",
+        "no time",
+        "overloaded",
+        "part-time job",
+        "part-time work",
+        "time management",
+        "too busy",
+        "workload" ;
+    ss:recommendsResource ss:StudySkillsSupport ;
+    ss:relatedTo ss:FallingBehind,
+        ss:Procrastination ;
+    ss:requiresReferral ss:AcademicAdvisingService ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB03,
+        ss:KB04,
+        ss:KB06 .
+
+ss:RevisionPlanning a ss:StudyPlanningConcern,
+        owl:NamedIndividual ;
+    rdfs:label "RevisionPlanning" ;
+    ss:description "Planning revision for upcoming examinations." ;
+    ss:expansionTerm "active revision",
+        "manageable chunks",
+        "past papers",
+        "revision schedule",
+        "study timetable" ;
+    ss:keyword "exam preparation",
+        "past papers",
+        "prepare for exam",
+        "revise",
+        "revision",
+        "revision plan",
+        "study for exams" ;
+    ss:recommendsResource ss:LibraryServices,
+        ss:StudySkillsSupport ;
+    ss:relatedTo ss:ExamAnxiety,
+        ss:StudyPlanning ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB02,
+        ss:KB03,
+        ss:KB06 .
+
+ss:SelfHelpResource a owl:Class ;
+    rdfs:label "SelfHelpResource" ;
+    rdfs:comment "Self-directed resources and university learning support." ;
+    rdfs:subClassOf ss:SupportResource .
+
+ss:WellbeingConcern a owl:Class ;
+    rdfs:label "WellbeingConcern" ;
+    rdfs:comment "Concerns about emotional, social or physical wellbeing." ;
+    rdfs:subClassOf ss:StudentConcern .
+
+ss:ExamAnxiety a ss:ExamStressConcern,
+        owl:NamedIndividual ;
+    rdfs:label "ExamAnxiety" ;
+    ss:description "Nervousness, panic or pressure before or during examinations." ;
+    ss:expansionTerm "breathing exercise",
+        "exam stress coping",
+        "revision breaks",
+        "sleep before exam",
+        "talk to someone" ;
+    ss:keyword "anxious about exam",
+        "anxious before my exam",
+        "exam anxiety",
+        "exam pressure",
+        "exam stress",
+        "exams",
+        "mind goes blank",
+        "nervous before exam",
+        "panic in exam",
+        "scared of exams",
+        "worried about exams" ;
+    ss:recommendsResource ss:StudySkillsSupport,
+        ss:WellbeingSelfCare ;
+    ss:relatedTo ss:GeneralStress,
+        ss:RevisionPlanning ;
+    ss:requiresReferral ss:UniversityCounsellingService ;
+    ss:riskLevel "low" ;
+    ss:supportedBy ss:KB01,
+        ss:KB02,
+        ss:KB08 .
+
+ss:PersistentLowMood a ss:EmotionalDistressConcern,
+        owl:NamedIndividual ;
+    rdfs:label "PersistentLowMood" ;
+    ss:description "Low mood, emptiness or anxiety lasting weeks." ;
+    ss:expansionTerm "counselling service",
+        "doctor",
+        "helpline",
+        "persistent low mood",
+        "seek professional help" ;
+    ss:keyword "crying every day",
+        "depressed",
+        "depression",
+        "feel empty",
+        "feel low",
+        "feeling down",
+        "feeling low",
+        "felt empty",
+        "felt low",
+        "hopeless",
+        "lost interest",
+        "nothing feels worth",
+        "panic attacks",
+        "worthless" ;
+    ss:recommendsResource ss:WellbeingSelfCare ;
+    ss:relatedTo ss:CrisisRisk,
+        ss:GeneralStress,
+        ss:Loneliness ;
+    ss:requiresReferral ss:MedicalPractitioner,
+        ss:NationalMentalHealthHelpline1926,
+        ss:UniversityCounsellingService ;
+    ss:riskLevel "moderate" ;
+    ss:supportedBy ss:KB10,
+        ss:KB12,
+        ss:KB13 .
+
+ss:ReferralService a owl:Class ;
+    rdfs:label "ReferralService" ;
+    rdfs:comment "A qualified human service to which a student can be referred." ;
+    rdfs:subClassOf ss:SupportResource .
+
+ss:StudySkillsSupport a ss:SelfHelpResource,
+        owl:NamedIndividual ;
+    ss:applicability "Study, revision, writing or time-management difficulties" ;
+    ss:description "Workshops or one-to-one help with study methods, writing, exam technique and time management." ;
+    ss:eligibility "Registered students" ;
+    ss:resourceTitle "Study skills and academic writing support" ;
+    ss:source "Generic guidance" ;
+    ss:verificationStatus "Generic - confirm details with your own university" .
+
+ss:StudentConcern a owl:Class ;
+    rdfs:label "StudentConcern" ;
+    rdfs:comment "Any issue or need that a student may raise." .
+
+ss:GuidanceDocument a owl:Class ;
+    rdfs:label "GuidanceDocument" ;
+    rdfs:comment "A knowledge-base document used by the RAG pipeline." .
+
